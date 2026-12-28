@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<title>Experiments · LIREZ GENESIS (demo)</title>
+<meta name="description" content="Demo of LIREZ GENESIS, a control room for AI agents that test small business ideas. Every agent result, customer and dollar in this demo is made up.">
+<meta property="og:title" content="Experiments · LIREZ GENESIS (demo)">
+<meta property="og:description" content="Demo of LIREZ GENESIS, a control room for AI agents that test small business ideas. Every agent result, customer and dollar in this demo is made up.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mohamadiai.github.io/lirez-genesis/experiments/">
+<link rel="canonical" href="https://mohamadiai.github.io/lirez-genesis/experiments/">
+<link rel="stylesheet" href="/lirez-genesis/demo/demo.css?v=cadfd056">
+
+<link rel="icon" href="/lirez-genesis/static/favicon.svg?v=1793534226" type="image/svg+xml">
+<link rel="stylesheet" href="/lirez-genesis/static/style.css?v=1793534226">
+<link rel="expect" href="#page-end" blocking="render">
+<script src="/lirez-genesis/static/boot.js?v=1793534226"></script>
+<script src="/lirez-genesis/static/app.js?v=1793534226" defer></script>
+</head>
+<body data-page="experiments" class="swarm-running">
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="/lirez-genesis/" aria-label="LIREZ GENESIS, Mission Control">
+      <img class="brand-mark" src="/lirez-genesis/static/favicon.svg?v=1793534226" alt="">
+      <span class="brand-text"><b>LIREZ GENESIS</b><small>Mission Control</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+<a href="/lirez-genesis/" class="nav-link " title="Overview">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#grid"></use></svg><span class="nav-label">Overview</span><span class="nav-short">Overview</span>
+</a>
+<a href="/lirez-genesis/approvals/" class="nav-link " title="Approval center">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#seal"></use></svg><span class="nav-label">Approval center</span><span class="nav-short">Approvals</span>
+  <span class="nav-count" data-live="approvals">3</span>
+</a>
+      <div class="nav-title">Business</div>
+<a href="/lirez-genesis/agents/" class="nav-link " title="The Swarm">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#swarm"></use></svg><span class="nav-label">The Swarm</span><span class="nav-short">Swarm</span>
+</a>
+<a href="/lirez-genesis/experiments/" class="nav-link on" title="Experiments" aria-current="page">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#flask"></use></svg><span class="nav-label">Experiments</span><span class="nav-short">Experiments</span>
+</a>
+<a href="/lirez-genesis/evolution/" class="nav-link " title="Evolution">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#branch"></use></svg><span class="nav-label">Evolution</span><span class="nav-short">Evolution</span>
+</a>
+<a href="/lirez-genesis/proposals/" class="nav-link " title="Supervisor proposals">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#sparkles"></use></svg><span class="nav-label">Supervisor proposals</span><span class="nav-short">Proposals</span>
+  <span class="nav-count" data-live="proposals">3</span>
+</a>
+<a href="/lirez-genesis/ledger/" class="nav-link " title="Ledger">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#banknote"></use></svg><span class="nav-label">Ledger</span><span class="nav-short">Ledger</span>
+</a>
+      <div class="nav-title">System</div>
+<a href="/lirez-genesis/tasks/" class="nav-link " title="Task queue">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#list"></use></svg><span class="nav-label">Task queue</span><span class="nav-short">Tasks</span>
+</a>
+<a href="/lirez-genesis/models/" class="nav-link " title="Models &amp; resources">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#cpu"></use></svg><span class="nav-label">Models &amp; resources</span><span class="nav-short">Models</span>
+  <span class="nav-count" data-live="models" hidden>0</span>
+</a>
+<a href="/lirez-genesis/settings/" class="nav-link " title="Policies &amp; settings">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#sliders"></use></svg><span class="nav-label">Policies &amp; settings</span><span class="nav-short">Settings</span>
+</a>
+<a href="/lirez-genesis/audit/" class="nav-link " title="Audit trail">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#shield"></use></svg><span class="nav-label">Audit trail</span><span class="nav-short">Audit</span>
+</a>
+      <div class="nav-title">Sandbox</div>
+<a href="/lirez-genesis/simulation/" class="nav-link " title="Simulation">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#cube"></use></svg><span class="nav-label">Simulation</span><span class="nav-short">Sandbox</span>
+</a>
+    </nav>
+    <a class="side-foot" href="/lirez-genesis/models/" title="AI ready">
+      <span class="dot good"></span>
+      <span><b>AI ready</b><small>Claude subscription · v0.1.0</small></span>
+    </a>
+  </aside>
+  <div class="main">
+    <div class="demo-note" role="note">
+  <p><b>This is a demo. Every result, customer and dollar here is made up.</b>
+    The real LIREZ GENESIS runs privately on its owner's computer, where AI agents research and plan real business tests.
+    It never contacts anyone or spends money by itself: a person approves and performs every outside action.</p>
+  <p class="demo-small">Try the buttons. Your changes stay in this browser.
+    <button type="button" class="demo-reset" data-demo-reset hidden>Reset the demo</button></p>
+</div>
+<header class="toolbar">
+      <div class="swarm-state running" data-swarm-state="running"><span class="pulse"></span><span><span class="long">Swarm </span>running</span></div>
+      <div class="toolbar-actions">
+<form method="post" action="/swarm/cancel-queued" class="inline" data-confirm="Every queued and waiting task will be cancelled, and the agents they belong to will be paused." data-confirm-title="Cancel queued work?" data-confirm-ok="Cancel the work">
+  <button class="btn " type="submit" aria-label="Cancel queued work"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#xcircle"></use></svg><span class="long">Cancel queued work</span><span class="short"></span></button>
+</form>
+<form method="post" action="/swarm/pause" class="inline" data-swarm="yes">
+  <button class="btn " type="submit" aria-label="Pause swarm"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#pause"></use></svg><span class="long">Pause swarm</span><span class="short">Pause</span></button>
+</form>
+<form method="post" action="/swarm/stop" class="inline" data-swarm="yes" data-confirm="No new work will start, and running tasks halt at their next checkpoint. Nothing runs until you resume." data-confirm-title="Stop everything?" data-confirm-ok="Emergency stop" data-confirm-danger="yes">
+  <button class="btn danger solid" type="submit" aria-label="Emergency stop"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#stop"></use></svg><span class="long">Emergency stop</span><span class="short">Stop</span></button>
+</form>
+      </div>
+    </header>
+    <main class="content" id="main">
+<div class="page-head"><div class="page-head-main"><h1>Experiments</h1>
+  <p>Each iteration is the cheapest test that could prove a business idea wrong.</p></div></div>
+<div class="card">
+  <div class="table-wrap"><table>
+    <tr><th>#</th><th>Agent</th><th>Hypothesis</th><th>Stage</th><th>Status</th><th>Outcome</th><th>Window</th><th>Updated</th></tr>
+    <tr data-l="exps" data-u="exp_76e56f913611"><td class="nowrap"><a href="/lirez-genesis/experiments/exp_76e56f913611/">#4</a></td>
+      <td><a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a></td>
+      <td class="small wrap">Small consulting firms and agencies (2-20 people) will pay a fixed fee for a structured first draft of a client proposal delivered within 48…</td>
+      <td class="small">5–6 · Permissions &amp; approval</td>
+      <td><span class="badge warn" title="Waiting for you to approve activation.">awaiting approval</span></td>
+      <td><span class="muted">—</span></td>
+      <td class="small"><span class="muted">not started</span></td>
+      <td class="small nowrap">18h ago</td></tr>
+    <tr data-l="exps" data-u="exp_7e822a0a44c3"><td class="nowrap"><a href="/lirez-genesis/experiments/exp_7e822a0a44c3/">#3</a></td>
+      <td><a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a></td>
+      <td class="small wrap">Small consulting firms and agencies (2-20 people) will pay a fixed fee for a structured first draft of a client proposal delivered within 48…</td>
+      <td class="small">11 · Next step scheduled</td>
+      <td><span class="badge good" title="">completed</span></td>
+      <td><span class="badge good" title="">met threshold</span></td>
+      <td class="small">from 2026-12-12</td>
+      <td class="small nowrap">18h ago</td></tr>
+    <tr data-l="exps" data-u="exp_415bfbef6b86"><td class="nowrap"><a href="/lirez-genesis/experiments/exp_415bfbef6b86/">#4</a></td>
+      <td><a href="/lirez-genesis/agents/agt_579868f4fb9d/">Lookout</a></td>
+      <td class="small wrap">Independent online shops in one niche will pay for a concise monthly report of competitors&#39; public prices, promotions and new products, beca…</td>
+      <td class="small">8 · Record outcomes</td>
+      <td><span class="badge info" title="">running</span></td>
+      <td><span class="muted">—</span></td>
+      <td class="small"><span class="muted">not started</span></td>
+      <td class="small nowrap">1d ago</td></tr>
+    <tr data-l="exps" data-u="exp_daaa11400d17"><td class="nowrap"><a href="/lirez-genesis/experiments/exp_daaa11400d17/">#4</a></td>
+      <td><a href="/lirez-genesis/agents/agt_de1cdaf5fd22/">Gearwright</a></td>
+      <td class="small wrap">Small online sellers (1-5 people) who run orders and inventory from spreadsheets will pay a one-time fee to automate their repetitive copy-p…</td>
+      <td class="small">5–6 · Permissions &amp; approval</td>
+      <td><span class="badge warn" title="Waiting for you to approve activation.">awaiting approval</span></td>
+      <td><span class="muted">—</span></td>
+      <td class="small"><span class="muted">not started</span></td>
+      <td class="small nowrap">2d ago</td></tr>
+    <tr data-l="exps" data-u="exp_524202608b9d"><td class="nowrap"><a href="/lirez-genesis/experiments/exp_524202608b9d/">#3</a></td>
+      <td><a href="/lirez-genesis/agents/agt_579868f4fb9d/">Lookout</a></td>
+      <td class="small wrap">Independent online shops in one niche will pay for a concise monthly report of competitors&#39; public prices, promotions and new products, beca…</td>
+      <td class="small">11 · Next step scheduled</td>
+      <td><span class="badge good" title="">completed</span></td>
+      <td><span class="badge good" title="">met threshold</span></td>
+      <td class="small">from 2026-12-15</td>
+      <td class="small nowrap">2d ago</td></tr>
+    <tr data-l="exps" data-u="exp_9ed6c5a47319"><td class="nowrap"><a href="/lirez-genesis/experiments/exp_9ed6c5a47319/">#3</a></td>
+      <td><a href="/lirez-genesis/agents/agt_de1cdaf5fd22/">Gearwright</a></td>
+      <td class="small wrap">Small online sellers (1-5 people) who run orders and inventory from spreadsheets will pay a one-time fee to automate their repetitive copy-p…</td>
+      <td class="small">11 · Next step scheduled</td>
+      <td><span class="badge good" title="">completed</span></td>
+      <td><span class="badge good" title="">met threshold</span></td>
+      <td class="small">from 2026-12-11</td>
+      <td class="small nowrap">2d ago</td></tr>
+    <tr data-l="exps" data-u="exp_855d30c9c177"><td class="nowrap"><a href="/lirez-genesis/experiments/exp_855d30c9c177/">#2</a></td>
+      <td><a href="/lirez-genesis/agents/agt_bdebaad4fa4b/">Prospector</a></td>
+      <td class="small wrap">Small nonprofits without a dedicated grant writer will pay for a researched shortlist of open grants matching their mission, region and size…</td>
+      <td class="small">8 · Record outcomes</td>
+      <td><span class="badge info" title="">running</span></td>
+      <td><span class="muted">—</span></td>
+      <td class="small">from 2026-12-24</td>
+      <td class="small nowrap">3d ago</td></tr>
+    <tr data-l="exps" data-u="exp_dd15959009a0"><td class="nowrap"><a href="/lirez-genesis/experiments/exp_dd15959009a0/">#1</a></td>
+      <td><a href="/lirez-genesis/agents/agt_bdebaad4fa4b/">Prospector</a></td>
+      <td class="small wrap">Small nonprofits without a dedicated grant writer will pay for a researched shortlist of open grants matching their mission, region and size…</td>
+      <td class="small">11 · Next step scheduled</td>
+      <td><span class="badge good" title="">completed</span></td>
+      <td><span class="badge serious" title="">warning</span></td>
+      <td class="small">from 2026-12-01</td>
+      <td class="small nowrap">5d ago</td></tr>
+    <tr data-l="exps" data-u="exp_ca3646b7067b"><td class="nowrap"><a href="/lirez-genesis/experiments/exp_ca3646b7067b/">#1</a></td>
+      <td><a href="/lirez-genesis/agents/agt_a786b639970e/">Quill-2a</a></td>
+      <td class="small wrap">Small consulting firms and agencies (2-20 people) will pay a fixed fee for a structured first draft of a client proposal delivered within 48…</td>
+      <td class="small">8 · Record outcomes</td>
+      <td><span class="badge info" title="">running</span></td>
+      <td><span class="muted">—</span></td>
+      <td class="small">from 2026-12-14</td>
+      <td class="small nowrap">13d ago</td></tr>
+    <tr data-l="exps" data-u="exp_a4320733526e"><td class="nowrap"><a href="/lirez-genesis/experiments/exp_a4320733526e/">#2</a></td>
+      <td><a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a></td>
+      <td class="small wrap">Small consulting firms and agencies (2-20 people) will pay a fixed fee for a structured first draft of a client proposal delivered within 48…</td>
+      <td class="small">11 · Next step scheduled</td>
+      <td><span class="badge good" title="">completed</span></td>
+      <td><span class="badge good" title="">promote</span></td>
+      <td class="small">from 2026-11-28</td>
+      <td class="small nowrap">15d ago</td></tr>
+    <tr data-l="exps" data-u="exp_4d6a4862d9c1"><td class="nowrap"><a href="/lirez-genesis/experiments/exp_4d6a4862d9c1/">#3</a></td>
+      <td><a href="/lirez-genesis/agents/agt_e0a41ffae82e/">Ledgerleaf</a></td>
+      <td class="small wrap">Independent tutors will buy a ready-made template pack for tracking students, sessions, payments and progress notes, because they patch toge…</td>
+      <td class="small">11 · Next step scheduled</td>
+      <td><span class="badge good" title="">completed</span></td>
+      <td><span class="badge critical" title="">retire</span></td>
+      <td class="small">from 2026-12-01</td>
+      <td class="small nowrap">19d ago</td></tr>
+    <tr data-l="exps" data-u="exp_a136a63cd941"><td class="nowrap"><a href="/lirez-genesis/experiments/exp_a136a63cd941/">#2</a></td>
+      <td><a href="/lirez-genesis/agents/agt_579868f4fb9d/">Lookout</a></td>
+      <td class="small wrap">Independent online shops in one niche will pay for a concise monthly report of competitors&#39; public prices, promotions and new products, beca…</td>
+      <td class="small">11 · Next step scheduled</td>
+      <td><span class="badge good" title="">completed</span></td>
+      <td><span class="badge serious" title="">warning</span></td>
+      <td class="small">from 2026-11-24</td>
+      <td class="small nowrap">23d ago</td></tr>
+    <tr data-l="exps" data-u="exp_fb95d8a30cd0"><td class="nowrap"><a href="/lirez-genesis/experiments/exp_fb95d8a30cd0/">#2</a></td>
+      <td><a href="/lirez-genesis/agents/agt_de1cdaf5fd22/">Gearwright</a></td>
+      <td class="small wrap">Small online sellers (1-5 people) who run orders and inventory from spreadsheets will pay a one-time fee to automate their repetitive copy-p…</td>
+      <td class="small">11 · Next step scheduled</td>
+      <td><span class="badge good" title="">completed</span></td>
+      <td><span class="badge serious" title="">warning</span></td>
+      <td class="small">from 2026-11-17</td>
+      <td class="small nowrap">26d ago</td></tr>
+    <tr data-l="exps" data-u="exp_239e5776f4b6"><td class="nowrap"><a href="/lirez-genesis/experiments/exp_239e5776f4b6/">#2</a></td>
+      <td><a href="/lirez-genesis/agents/agt_e0a41ffae82e/">Ledgerleaf</a></td>
+      <td class="small wrap">Independent tutors will buy a ready-made template pack for tracking students, sessions, payments and progress notes, because they patch toge…</td>
+      <td class="small">11 · Next step scheduled</td>
+      <td><span class="badge good" title="">completed</span></td>
+      <td><span class="badge warn" title="">review</span></td>
+      <td class="small">from 2026-11-22</td>
+      <td class="small nowrap">28d ago</td></tr>
+    <tr data-l="exps" data-u="exp_72b7d77f4db6"><td class="nowrap"><a href="/lirez-genesis/experiments/exp_72b7d77f4db6/">#1</a></td>
+      <td><a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a></td>
+      <td class="small wrap">Small consulting firms and agencies (2-20 people) will pay a fixed fee for a structured first draft of a client proposal delivered within 48…</td>
+      <td class="small">11 · Next step scheduled</td>
+      <td><span class="badge good" title="">completed</span></td>
+      <td><span class="badge good" title="">met threshold</span></td>
+      <td class="small">from 2026-11-13</td>
+      <td class="small nowrap">30d ago</td></tr>
+    <tr data-l="exps" data-u="exp_b8bb72510c88"><td class="nowrap"><a href="/lirez-genesis/experiments/exp_b8bb72510c88/">#1</a></td>
+      <td><a href="/lirez-genesis/agents/agt_579868f4fb9d/">Lookout</a></td>
+      <td class="small wrap">Independent online shops in one niche will pay for a concise monthly report of competitors&#39; public prices, promotions and new products, beca…</td>
+      <td class="small">11 · Next step scheduled</td>
+      <td><span class="badge good" title="">completed</span></td>
+      <td><span class="badge good" title="">met threshold</span></td>
+      <td class="small">from 2026-11-13</td>
+      <td class="small nowrap">33d ago</td></tr>
+    <tr data-l="exps" data-u="exp_26b48eec8ae1"><td class="nowrap"><a href="/lirez-genesis/experiments/exp_26b48eec8ae1/">#1</a></td>
+      <td><a href="/lirez-genesis/agents/agt_e0a41ffae82e/">Ledgerleaf</a></td>
+      <td class="small wrap">Independent tutors will buy a ready-made template pack for tracking students, sessions, payments and progress notes, because they patch toge…</td>
+      <td class="small">11 · Next step scheduled</td>
+      <td><span class="badge good" title="">completed</span></td>
+      <td><span class="badge serious" title="">warning</span></td>
+      <td class="small">from 2026-11-14</td>
+      <td class="small nowrap">36d ago</td></tr>
+    <tr data-l="exps" data-u="exp_04a73fdea32d"><td class="nowrap"><a href="/lirez-genesis/experiments/exp_04a73fdea32d/">#1</a></td>
+      <td><a href="/lirez-genesis/agents/agt_de1cdaf5fd22/">Gearwright</a></td>
+      <td class="small wrap">Small online sellers (1-5 people) who run orders and inventory from spreadsheets will pay a one-time fee to automate their repetitive copy-p…</td>
+      <td class="small">5–6 · Permissions &amp; approval</td>
+      <td><span class="badge muted" title="">abandoned</span></td>
+      <td><span class="muted">—</span></td>
+      <td class="small"><span class="muted">not started</span></td>
+      <td class="small nowrap">42d ago</td></tr>
+  </table></div>
+</div>
+    </main>
+  </div>
+</div>
+<div class="toasts" aria-live="polite">
+</div>
+<dialog class="sheet" id="confirm-sheet" aria-labelledby="sheet-title" aria-describedby="sheet-text">
+  <div class="sheet-icon"><span data-icon="ask"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#info"></use></svg></span><span data-icon="warn" hidden><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#warning"></use></svg></span></div>
+  <h2 id="sheet-title">Are you sure?</h2>
+  <p id="sheet-text"></p>
+  <div class="sheet-actions">
+    <button type="button" class="btn" data-sheet="cancel"><span>Keep as is</span></button>
+    <button type="button" class="btn primary" data-sheet="ok"><span>Continue</span></button>
+  </div>
+</dialog>
+<script src="/lirez-genesis/demo/demo.js?v=cadfd056"></script>
+<div id="page-end"></div>
+</body>
+</html>

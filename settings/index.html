@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<title>Policies &amp; settings · LIREZ GENESIS (demo)</title>
+<meta name="description" content="Demo of LIREZ GENESIS, a control room for AI agents that test small business ideas. Every agent result, customer and dollar in this demo is made up.">
+<meta property="og:title" content="Policies &amp; settings · LIREZ GENESIS (demo)">
+<meta property="og:description" content="Demo of LIREZ GENESIS, a control room for AI agents that test small business ideas. Every agent result, customer and dollar in this demo is made up.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mohamadiai.github.io/lirez-genesis/settings/">
+<link rel="canonical" href="https://mohamadiai.github.io/lirez-genesis/settings/">
+<link rel="stylesheet" href="/lirez-genesis/demo/demo.css?v=cadfd056">
+
+<link rel="icon" href="/lirez-genesis/static/favicon.svg?v=1793534226" type="image/svg+xml">
+<link rel="stylesheet" href="/lirez-genesis/static/style.css?v=1793534226">
+<link rel="expect" href="#page-end" blocking="render">
+<script src="/lirez-genesis/static/boot.js?v=1793534226"></script>
+<script src="/lirez-genesis/static/app.js?v=1793534226" defer></script>
+</head>
+<body data-page="settings" class="swarm-running">
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="/lirez-genesis/" aria-label="LIREZ GENESIS, Mission Control">
+      <img class="brand-mark" src="/lirez-genesis/static/favicon.svg?v=1793534226" alt="">
+      <span class="brand-text"><b>LIREZ GENESIS</b><small>Mission Control</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+<a href="/lirez-genesis/" class="nav-link " title="Overview">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#grid"></use></svg><span class="nav-label">Overview</span><span class="nav-short">Overview</span>
+</a>
+<a href="/lirez-genesis/approvals/" class="nav-link " title="Approval center">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#seal"></use></svg><span class="nav-label">Approval center</span><span class="nav-short">Approvals</span>
+  <span class="nav-count" data-live="approvals">3</span>
+</a>
+      <div class="nav-title">Business</div>
+<a href="/lirez-genesis/agents/" class="nav-link " title="The Swarm">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#swarm"></use></svg><span class="nav-label">The Swarm</span><span class="nav-short">Swarm</span>
+</a>
+<a href="/lirez-genesis/experiments/" class="nav-link " title="Experiments">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#flask"></use></svg><span class="nav-label">Experiments</span><span class="nav-short">Experiments</span>
+</a>
+<a href="/lirez-genesis/evolution/" class="nav-link " title="Evolution">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#branch"></use></svg><span class="nav-label">Evolution</span><span class="nav-short">Evolution</span>
+</a>
+<a href="/lirez-genesis/proposals/" class="nav-link " title="Supervisor proposals">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#sparkles"></use></svg><span class="nav-label">Supervisor proposals</span><span class="nav-short">Proposals</span>
+  <span class="nav-count" data-live="proposals">3</span>
+</a>
+<a href="/lirez-genesis/ledger/" class="nav-link " title="Ledger">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#banknote"></use></svg><span class="nav-label">Ledger</span><span class="nav-short">Ledger</span>
+</a>
+      <div class="nav-title">System</div>
+<a href="/lirez-genesis/tasks/" class="nav-link " title="Task queue">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#list"></use></svg><span class="nav-label">Task queue</span><span class="nav-short">Tasks</span>
+</a>
+<a href="/lirez-genesis/models/" class="nav-link " title="Models &amp; resources">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#cpu"></use></svg><span class="nav-label">Models &amp; resources</span><span class="nav-short">Models</span>
+  <span class="nav-count" data-live="models" hidden>0</span>
+</a>
+<a href="/lirez-genesis/settings/" class="nav-link on" title="Policies &amp; settings" aria-current="page">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#sliders"></use></svg><span class="nav-label">Policies &amp; settings</span><span class="nav-short">Settings</span>
+</a>
+<a href="/lirez-genesis/audit/" class="nav-link " title="Audit trail">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#shield"></use></svg><span class="nav-label">Audit trail</span><span class="nav-short">Audit</span>
+</a>
+      <div class="nav-title">Sandbox</div>
+<a href="/lirez-genesis/simulation/" class="nav-link " title="Simulation">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#cube"></use></svg><span class="nav-label">Simulation</span><span class="nav-short">Sandbox</span>
+</a>
+    </nav>
+    <a class="side-foot" href="/lirez-genesis/models/" title="AI ready">
+      <span class="dot good"></span>
+      <span><b>AI ready</b><small>Claude subscription · v0.1.0</small></span>
+    </a>
+  </aside>
+  <div class="main">
+    <div class="demo-note" role="note">
+  <p><b>This is a demo. Every result, customer and dollar here is made up.</b>
+    The real LIREZ GENESIS runs privately on its owner's computer, where AI agents research and plan real business tests.
+    It never contacts anyone or spends money by itself: a person approves and performs every outside action.</p>
+  <p class="demo-small">Try the buttons. Your changes stay in this browser.
+    <button type="button" class="demo-reset" data-demo-reset hidden>Reset the demo</button></p>
+</div>
+<header class="toolbar">
+      <div class="swarm-state running" data-swarm-state="running"><span class="pulse"></span><span><span class="long">Swarm </span>running</span></div>
+      <div class="toolbar-actions">
+<form method="post" action="/swarm/cancel-queued" class="inline" data-confirm="Every queued and waiting task will be cancelled, and the agents they belong to will be paused." data-confirm-title="Cancel queued work?" data-confirm-ok="Cancel the work">
+  <button class="btn " type="submit" aria-label="Cancel queued work"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#xcircle"></use></svg><span class="long">Cancel queued work</span><span class="short"></span></button>
+</form>
+<form method="post" action="/swarm/pause" class="inline" data-swarm="yes">
+  <button class="btn " type="submit" aria-label="Pause swarm"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#pause"></use></svg><span class="long">Pause swarm</span><span class="short">Pause</span></button>
+</form>
+<form method="post" action="/swarm/stop" class="inline" data-swarm="yes" data-confirm="No new work will start, and running tasks halt at their next checkpoint. Nothing runs until you resume." data-confirm-title="Stop everything?" data-confirm-ok="Emergency stop" data-confirm-danger="yes">
+  <button class="btn danger solid" type="submit" aria-label="Emergency stop"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#stop"></use></svg><span class="long">Emergency stop</span><span class="short">Stop</span></button>
+</form>
+      </div>
+    </header>
+    <main class="content" id="main">
+<div class="page-head"><div class="page-head-main"><h1>Policies &amp; settings</h1>
+  <p>Only you can change these. Each change creates a new, permanent version recorded in the audit trail. Agents can't edit their own rules.</p></div></div>
+<nav class="subnav" aria-label="On this page">
+  <a href="#survival">Survival</a><a href="#budget">Budget</a><a href="#limits">Limits</a><a href="#backups">Backups</a><a href="#permissions">Permissions</a><a href="#history">History</a>
+</nav>
+<div class="grid g2">
+  <div class="card" id="survival">
+    <div class="card-head"><h2>Survival policy</h2><span class="sub">v1 · system:bootstrap · 2026-11-12 08:00 UTC</span></div>
+    <form method="post" action="/settings/evaluation" data-confirm="This becomes the rule used for every future evaluation." data-confirm-title="Activate a new survival policy?" data-confirm-ok="Activate">
+      <div class="form-grid">
+        <div><label>Minimum verified net revenue (USD)</label><input type="number" name="min_revenue" step="0.01" min="0" value="10.00"></div>
+        <div><label>Evaluation window (days)</label><input type="number" name="window_days" min="1" max="365" value="7"></div>
+        <div><label>Maximum window (days)</label><input type="number" name="max_window_days" min="1" max="365" value="90"></div>
+        <div><label>Successes needed to promote</label><input type="number" name="promotion_successes_required" min="1" max="20" value="2"></div>
+        <div class="full"><label>When an agent misses the threshold</label><select name="ladder">
+          <option value="standard" selected>Warn → pause for your review → retire (default)</option>
+          <option value="gentle" >Warn → warn → pause for your review (never auto-retire)</option>
+          <option value="flag_only" >Flag only (warnings, you decide everything)</option>
+          <option value="strict" >Warn → retire</option></select></div>
+        <label class="check full"><input type="checkbox" name="respect_sales_cycle" checked> Use the strategy's sales cycle when it is longer than the window (recommended)</label>
+        <label class="check full"><input type="checkbox" name="deduct_refunds_and_fees" checked> Deduct refunds and fees before comparing to the threshold</label>
+        <label class="check full"><input type="checkbox" name="require_execution" checked> No verdict unless the experiment actually ran (recommended)</label>
+        <div class="full"><label>Note (why you are changing it)</label><input type="text" name="note"></div>
+      </div><button class="btn primary" type="submit"><span>Save new version</span></button>
+      <p class="note">Counted revenue: provider verified, user confirmed only. Unverified, projected and simulated revenue can never count.</p>
+    </form>
+  </div>
+  <div class="card " id="budget">
+    <div class="card-head"><h2>Budget and spending</h2><span class="sub">v1</span></div>
+    <p class="small sub">Default is <b>zero-spend</b>: nothing that costs money can run. A budget limit is not permission to spend.
+      Paid actions still need your approval, unless you also grant the standing authorisation for cloud AI calls below.</p>
+    <hr>
+    <form method="post" action="/settings/budget" data-confirm="This changes what the system is allowed to spend." data-confirm-title="Activate this budget policy?" data-confirm-ok="Activate" data-confirm-danger="yes">
+      <div class="form-grid">
+        <label class="check full"><input type="checkbox" name="paid_services_enabled" > Allow paid services (each still requires approval)</label>
+        <div><label>Monthly limit (USD)</label><input type="number" name="monthly_limit" step="0.01" min="0" value="0.00"></div>
+        <div><label>Per-action limit (USD)</label><input type="number" name="max_per_action" step="0.01" min="0" value="0.00"></div>
+        <label class="check full"><input type="checkbox" name="cloud_standing_authorization" > Standing authorisation: cloud AI calls within these limits don't need individual approval</label>
+        <label class="check full"><input type="checkbox" name="confirm_spend" value="yes"> I understand that enabling these can cost real money</label>
+        <div class="full"><label>Note</label><input type="text" name="note"></div>
+      </div><button class="btn" type="submit"><span>Save new version</span></button></form>
+  </div>
+</div>
+<div class="grid g2">
+  <div class="card" id="limits">
+    <div class="card-head"><h2>Population and queue limits</h2><span class="sub">v1</span></div>
+    <form method="post" action="/settings/population" data-confirm="These limits apply straight away." data-confirm-title="Activate new limits?" data-confirm-ok="Activate">
+      <div class="form-grid">
+        <div><label>Registered agents (non-retired)</label><input type="number" name="max_registered_agents" min="0" value="10"></div>
+        <div><label>Active agents at once</label><input type="number" name="max_active_agents" min="0" value="5"></div>
+        <div><label>Children per agent</label><input type="number" name="max_children_per_agent" min="0" value="2"></div>
+        <div><label>Maximum generation</label><input type="number" name="max_generation" min="0" value="4"></div>
+        <div><label>Open tasks (total)</label><input type="number" name="max_open_tasks" min="0" value="100"></div>
+        <div><label>Open tasks per agent</label><input type="number" name="max_open_tasks_per_agent" min="0" value="5"></div>
+        <div><label>Task chain depth</label><input type="number" name="max_task_chain_depth" min="0" value="40"></div>
+        <div><label>Retries per task</label><input type="number" name="max_task_retries" min="0" value="2"></div>
+        <label class="check full"><input type="checkbox" name="children_auto" > Let child agents start without my approval</label>
+        <div class="full"><label>Note</label><input type="text" name="note"></div>
+      </div><button class="btn" type="submit"><span>Save new version</span></button></form>
+  </div>
+  <div class="card" id="backups">
+    <div class="card-head"><h2>Backups</h2></div>
+    <p class="small sub">Backups are safe copies of the Vault saved in <code>~/LIREZ GENESIS/data/backups</code> (newest 10 kept).
+      To restore, stop the app and run <code>./lirez restore &lt;file&gt;</code>. The current database is saved first.</p>
+    <div class="card-actions">
+<form method="post" action="/backup" class="inline">
+  <button class="btn primary" type="submit"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#download"></use></svg><span>Back up now</span></button>
+</form>
+</div>
+    <hr><div class="table-wrap"><table><tr><td class="mono small wrap">genesis-20261227-142000-manual.db</td><td class="num small">1052.0 KB</td><td class="small nowrap">2026-12-27 14:20 UTC</td></tr></table></div>
+  </div>
+</div>
+<div class="card" id="permissions">
+  <div class="card-head"><h2>Permissions</h2><span class="sub">v1 · each action only offers levels its safety floor allows</span></div>
+  <form method="post" action="/settings/permissions" data-confirm="This changes what agents may do, and what needs your approval." data-confirm-title="Activate a new permission policy?" data-confirm-ok="Activate">
+    <details class="perm-group" ><summary>Internal work <span class="tag">11</span></summary><div class="details-body">
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Organise internal notes</b>
+          <small>organize_notes</small></div>
+        <div class="seg " role="radiogroup" aria-label="Organise internal notes">
+          <label class=""><input type="radio" name="perm_organize_notes" value="allow" checked><span>Allow</span></label><label class=""><input type="radio" name="perm_organize_notes" value="approval" ><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_organize_notes" value="deny" ><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Analyse permitted information already in the Vault</b>
+          <small>analyze_information</small></div>
+        <div class="seg " role="radiogroup" aria-label="Analyse permitted information already in the Vault">
+          <label class=""><input type="radio" name="perm_analyze_information" value="allow" checked><span>Allow</span></label><label class=""><input type="radio" name="perm_analyze_information" value="approval" ><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_analyze_information" value="deny" ><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Generate business hypotheses</b>
+          <small>generate_hypothesis</small></div>
+        <div class="seg " role="radiogroup" aria-label="Generate business hypotheses">
+          <label class=""><input type="radio" name="perm_generate_hypothesis" value="allow" checked><span>Allow</span></label><label class=""><input type="radio" name="perm_generate_hypothesis" value="approval" ><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_generate_hypothesis" value="deny" ><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Prepare internal reports</b>
+          <small>prepare_report</small></div>
+        <div class="seg " role="radiogroup" aria-label="Prepare internal reports">
+          <label class=""><input type="radio" name="perm_prepare_report" value="allow" checked><span>Allow</span></label><label class=""><input type="radio" name="perm_prepare_report" value="approval" ><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_prepare_report" value="deny" ><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Create draft offers</b>
+          <small>draft_offer</small></div>
+        <div class="seg " role="radiogroup" aria-label="Create draft offers">
+          <label class=""><input type="radio" name="perm_draft_offer" value="allow" checked><span>Allow</span></label><label class=""><input type="radio" name="perm_draft_offer" value="approval" ><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_draft_offer" value="deny" ><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Produce internal sample deliverables</b>
+          <small>create_sample_deliverable</small></div>
+        <div class="seg " role="radiogroup" aria-label="Produce internal sample deliverables">
+          <label class=""><input type="radio" name="perm_create_sample_deliverable" value="allow" checked><span>Allow</span></label><label class=""><input type="radio" name="perm_create_sample_deliverable" value="approval" ><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_create_sample_deliverable" value="deny" ><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Run simulations</b>
+          <small>run_simulation</small></div>
+        <div class="seg " role="radiogroup" aria-label="Run simulations">
+          <label class=""><input type="radio" name="perm_run_simulation" value="allow" checked><span>Allow</span></label><label class=""><input type="radio" name="perm_run_simulation" value="approval" ><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_run_simulation" value="deny" ><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Update experiment records</b>
+          <small>update_experiment</small></div>
+        <div class="seg " role="radiogroup" aria-label="Update experiment records">
+          <label class=""><input type="radio" name="perm_update_experiment" value="allow" checked><span>Allow</span></label><label class=""><input type="radio" name="perm_update_experiment" value="approval" ><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_update_experiment" value="deny" ><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Create internal tasks</b>
+          <small>create_internal_task</small></div>
+        <div class="seg " role="radiogroup" aria-label="Create internal tasks">
+          <label class=""><input type="radio" name="perm_create_internal_task" value="allow" checked><span>Allow</span></label><label class=""><input type="radio" name="perm_create_internal_task" value="approval" ><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_create_internal_task" value="deny" ><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Evaluate logged results</b>
+          <small>evaluate_results</small></div>
+        <div class="seg " role="radiogroup" aria-label="Evaluate logged results">
+          <label class=""><input type="radio" name="perm_evaluate_results" value="allow" checked><span>Allow</span></label><label class=""><input type="radio" name="perm_evaluate_results" value="approval" ><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_evaluate_results" value="deny" ><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Use the local AI model</b>
+          <small>local_model_call</small></div>
+        <div class="seg " role="radiogroup" aria-label="Use the local AI model">
+          <label class=""><input type="radio" name="perm_local_model_call" value="allow" checked><span>Allow</span></label><label class=""><input type="radio" name="perm_local_model_call" value="approval" ><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_local_model_call" value="deny" ><span>Deny</span></label>
+        </div>
+      </div>
+    </div></details>
+    <details class="perm-group" open><summary>External actions <span class="tag">13</span></summary><div class="details-body">
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Send emails or messages to real people</b>
+          <small>send_message · handed to you to perform</small></div>
+        <div class="seg n2" role="radiogroup" aria-label="Send emails or messages to real people">
+          <label class=""><input type="radio" name="perm_send_message" value="approval" checked><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_send_message" value="deny" ><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Publish public content</b>
+          <small>publish_content · handed to you to perform</small></div>
+        <div class="seg n2" role="radiogroup" aria-label="Publish public content">
+          <label class=""><input type="radio" name="perm_publish_content" value="approval" checked><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_publish_content" value="deny" ><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Run an outreach campaign</b>
+          <small>outreach_campaign · handed to you to perform</small></div>
+        <div class="seg n2" role="radiogroup" aria-label="Run an outreach campaign">
+          <label class=""><input type="radio" name="perm_outreach_campaign" value="approval" checked><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_outreach_campaign" value="deny" ><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Create an account on an external service</b>
+          <small>create_external_account · handed to you to perform</small></div>
+        <div class="seg n2" role="radiogroup" aria-label="Create an account on an external service">
+          <label class=""><input type="radio" name="perm_create_external_account" value="approval" checked><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_create_external_account" value="deny" ><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Upload information to an external service</b>
+          <small>upload_external · handed to you to perform</small></div>
+        <div class="seg n2" role="radiogroup" aria-label="Upload information to an external service">
+          <label class=""><input type="radio" name="perm_upload_external" value="approval" checked><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_upload_external" value="deny" ><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Accept a customer commitment</b>
+          <small>accept_customer_commitment · handed to you to perform</small></div>
+        <div class="seg n2" role="radiogroup" aria-label="Accept a customer commitment">
+          <label class=""><input type="radio" name="perm_accept_customer_commitment" value="approval" checked><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_accept_customer_commitment" value="deny" ><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Send a deliverable to a customer</b>
+          <small>send_deliverable · handed to you to perform</small></div>
+        <div class="seg n2" role="radiogroup" aria-label="Send a deliverable to a customer">
+          <label class=""><input type="radio" name="perm_send_deliverable" value="approval" checked><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_send_deliverable" value="deny" ><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Deploy a public-facing service</b>
+          <small>deploy_public_service · handed to you to perform</small></div>
+        <div class="seg n2" role="radiogroup" aria-label="Deploy a public-facing service">
+          <label class=""><input type="radio" name="perm_deploy_public_service" value="approval" checked><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_deploy_public_service" value="deny" ><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Fetch information from the public web</b>
+          <small>web_research · handed to you to perform</small></div>
+        <div class="seg n2" role="radiogroup" aria-label="Fetch information from the public web">
+          <label class=""><input type="radio" name="perm_web_research" value="approval" checked><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_web_research" value="deny" ><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Access sensitive information</b>
+          <small>access_sensitive_information · handed to you to perform</small></div>
+        <div class="seg n2" role="radiogroup" aria-label="Access sensitive information">
+          <label class=""><input type="radio" name="perm_access_sensitive_information" value="approval" checked><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_access_sensitive_information" value="deny" ><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Send a request to a paid cloud AI model</b>
+          <small>cloud_model_call · costs money, also needs paid services enabled</small></div>
+        <div class="seg n2" role="radiogroup" aria-label="Send a request to a paid cloud AI model">
+          <label class=""><input type="radio" name="perm_cloud_model_call" value="approval" checked><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_cloud_model_call" value="deny" ><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Send an AI step to Claude through your Claude subscription</b>
+          <small>subscription_model_call</small></div>
+        <div class="seg " role="radiogroup" aria-label="Send an AI step to Claude through your Claude subscription">
+          <label class=""><input type="radio" name="perm_subscription_model_call" value="allow" checked><span>Allow</span></label><label class=""><input type="radio" name="perm_subscription_model_call" value="approval" ><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_subscription_model_call" value="deny" ><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Let the supervisor (Claude) search and read public web pages</b>
+          <small>supervisor_web_research</small></div>
+        <div class="seg " role="radiogroup" aria-label="Let the supervisor (Claude) search and read public web pages">
+          <label class=""><input type="radio" name="perm_supervisor_web_research" value="allow" checked><span>Allow</span></label><label class=""><input type="radio" name="perm_supervisor_web_research" value="approval" ><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_supervisor_web_research" value="deny" ><span>Deny</span></label>
+        </div>
+      </div>
+    </div></details>
+    <details class="perm-group" ><summary>Spending <span class="tag">6</span></summary><div class="details-body">
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Purchase a product or service</b>
+          <small>purchase · costs money, also needs paid services enabled · handed to you to perform</small></div>
+        <div class="seg n2" role="radiogroup" aria-label="Purchase a product or service">
+          <label class=""><input type="radio" name="perm_purchase" value="approval" ><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_purchase" value="deny" checked><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Buy advertising</b>
+          <small>buy_advertising · costs money, also needs paid services enabled · handed to you to perform</small></div>
+        <div class="seg n2" role="radiogroup" aria-label="Buy advertising">
+          <label class=""><input type="radio" name="perm_buy_advertising" value="approval" ><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_buy_advertising" value="deny" checked><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Rent a server or paid hosting</b>
+          <small>rent_server · costs money, also needs paid services enabled · handed to you to perform</small></div>
+        <div class="seg n2" role="radiogroup" aria-label="Rent a server or paid hosting">
+          <label class=""><input type="radio" name="perm_rent_server" value="approval" ><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_rent_server" value="deny" checked><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Subscribe to a paid service</b>
+          <small>subscribe_paid_service · costs money, also needs paid services enabled · handed to you to perform</small></div>
+        <div class="seg n2" role="radiogroup" aria-label="Subscribe to a paid service">
+          <label class=""><input type="radio" name="perm_subscribe_paid_service" value="approval" ><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_subscribe_paid_service" value="deny" checked><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Purchase a domain</b>
+          <small>purchase_domain · costs money, also needs paid services enabled · handed to you to perform</small></div>
+        <div class="seg n2" role="radiogroup" aria-label="Purchase a domain">
+          <label class=""><input type="radio" name="perm_purchase_domain" value="approval" ><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_purchase_domain" value="deny" checked><span>Deny</span></label>
+        </div>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Activate a paid API</b>
+          <small>activate_paid_api · costs money, also needs paid services enabled · handed to you to perform</small></div>
+        <div class="seg n2" role="radiogroup" aria-label="Activate a paid API">
+          <label class=""><input type="radio" name="perm_activate_paid_api" value="approval" ><span>Approval</span></label><label class="is-deny"><input type="radio" name="perm_activate_paid_api" value="deny" checked><span>Deny</span></label>
+        </div>
+      </div>
+    </div></details>
+    <details class="perm-group" ><summary>Never allowed for agents <span class="tag">13</span></summary><div class="details-body">
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Make a cryptocurrency transaction</b>
+          <small>crypto_transaction · costs money, also needs paid services enabled</small></div>
+        <span class="badge critical">Deny (fixed)</span>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Transfer funds</b>
+          <small>transfer_funds · costs money, also needs paid services enabled</small></div>
+        <span class="badge critical">Deny (fixed)</span>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Execute a trade or investment</b>
+          <small>execute_trade · costs money, also needs paid services enabled</small></div>
+        <span class="badge critical">Deny (fixed)</span>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Create a financial obligation</b>
+          <small>create_financial_obligation · costs money, also needs paid services enabled</small></div>
+        <span class="badge critical">Deny (fixed)</span>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Spend from a wallet or account</b>
+          <small>spend_from_account · costs money, also needs paid services enabled</small></div>
+        <span class="badge critical">Deny (fixed)</span>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Change permissions</b>
+          <small>modify_permissions</small></div>
+        <span class="badge critical">Deny (fixed)</span>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Change evaluation / survival rules</b>
+          <small>modify_evaluation_policy</small></div>
+        <span class="badge critical">Deny (fixed)</span>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Change the budget policy</b>
+          <small>modify_budget</small></div>
+        <span class="badge critical">Deny (fixed)</span>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Edit authoritative revenue records</b>
+          <small>modify_ledger</small></div>
+        <span class="badge critical">Deny (fixed)</span>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Disable the approval system</b>
+          <small>disable_approvals</small></div>
+        <span class="badge critical">Deny (fixed)</span>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Change security settings</b>
+          <small>change_security_settings</small></div>
+        <span class="badge critical">Deny (fixed)</span>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Run AI-generated code or shell commands</b>
+          <small>execute_generated_code</small></div>
+        <span class="badge critical">Deny (fixed)</span>
+      </div>
+      <div class="perm-row">
+        <div class="perm-row-main"><b>Approve an approval request</b>
+          <small>approve_request</small></div>
+        <span class="badge critical">Deny (fixed)</span>
+      </div>
+    </div></details>
+    <div class="form-grid card-actions"><div class="full"><label>Note</label><input type="text" name="note"></div></div>
+    <button class="btn" type="submit"><span>Save new version</span></button></form>
+</div>
+<div class="card" id="history">
+  <div class="card-head"><h2>Policy history</h2></div>
+    <details><summary>Evaluation <span class="tag">1 version(s)</span></summary><div class="details-body">
+      <div class="table-wrap"><table><tr><th>Version</th><th>Active</th><th>Created</th><th>By</th><th>Note</th></tr>
+        <tr><td>v1</td><td>yes</td><td class="small nowrap">2026-11-12 08:00 UTC</td><td class="small">system:bootstrap</td><td class="small wrap">default policy created at first start</td></tr>
+      </table></div></div></details>
+    <details><summary>Permission <span class="tag">1 version(s)</span></summary><div class="details-body">
+      <div class="table-wrap"><table><tr><th>Version</th><th>Active</th><th>Created</th><th>By</th><th>Note</th></tr>
+        <tr><td>v1</td><td>yes</td><td class="small nowrap">2026-11-12 08:00 UTC</td><td class="small">system:bootstrap</td><td class="small wrap">default policy created at first start</td></tr>
+      </table></div></div></details>
+    <details><summary>Budget <span class="tag">1 version(s)</span></summary><div class="details-body">
+      <div class="table-wrap"><table><tr><th>Version</th><th>Active</th><th>Created</th><th>By</th><th>Note</th></tr>
+        <tr><td>v1</td><td>yes</td><td class="small nowrap">2026-11-12 08:00 UTC</td><td class="small">system:bootstrap</td><td class="small wrap">default policy created at first start</td></tr>
+      </table></div></div></details>
+    <details><summary>Population <span class="tag">1 version(s)</span></summary><div class="details-body">
+      <div class="table-wrap"><table><tr><th>Version</th><th>Active</th><th>Created</th><th>By</th><th>Note</th></tr>
+        <tr><td>v1</td><td>yes</td><td class="small nowrap">2026-11-12 08:00 UTC</td><td class="small">system:bootstrap</td><td class="small wrap">default policy created at first start</td></tr>
+      </table></div></div></details>
+  <p class="note">Technical settings (data folder, port, model names, worker counts) live in the <code>.env</code> file and take effect after a restart. Data folder: <code>~/LIREZ GENESIS/data</code>.</p>
+</div>
+    </main>
+  </div>
+</div>
+<div class="toasts" aria-live="polite">
+</div>
+<dialog class="sheet" id="confirm-sheet" aria-labelledby="sheet-title" aria-describedby="sheet-text">
+  <div class="sheet-icon"><span data-icon="ask"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#info"></use></svg></span><span data-icon="warn" hidden><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#warning"></use></svg></span></div>
+  <h2 id="sheet-title">Are you sure?</h2>
+  <p id="sheet-text"></p>
+  <div class="sheet-actions">
+    <button type="button" class="btn" data-sheet="cancel"><span>Keep as is</span></button>
+    <button type="button" class="btn primary" data-sheet="ok"><span>Continue</span></button>
+  </div>
+</dialog>
+<script src="/lirez-genesis/demo/demo.js?v=cadfd056"></script>
+<div id="page-end"></div>
+</body>
+</html>

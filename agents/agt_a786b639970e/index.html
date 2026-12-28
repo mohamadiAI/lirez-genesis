@@ -1,0 +1,384 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<title>Quill-2a · LIREZ GENESIS (demo)</title>
+<meta name="description" content="Demo of LIREZ GENESIS, a control room for AI agents that test small business ideas. Every agent result, customer and dollar in this demo is made up.">
+<meta property="og:title" content="Quill-2a · LIREZ GENESIS (demo)">
+<meta property="og:description" content="Demo of LIREZ GENESIS, a control room for AI agents that test small business ideas. Every agent result, customer and dollar in this demo is made up.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mohamadiai.github.io/lirez-genesis/agents/agt_a786b639970e/">
+<link rel="canonical" href="https://mohamadiai.github.io/lirez-genesis/agents/agt_a786b639970e/">
+<link rel="stylesheet" href="/lirez-genesis/demo/demo.css?v=cadfd056">
+
+<link rel="icon" href="/lirez-genesis/static/favicon.svg?v=1793534226" type="image/svg+xml">
+<link rel="stylesheet" href="/lirez-genesis/static/style.css?v=1793534226">
+<link rel="expect" href="#page-end" blocking="render">
+<script src="/lirez-genesis/static/boot.js?v=1793534226"></script>
+<script src="/lirez-genesis/static/app.js?v=1793534226" defer></script>
+</head>
+<body data-page="agents/agt_a786b639970e" class="swarm-running">
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="/lirez-genesis/" aria-label="LIREZ GENESIS, Mission Control">
+      <img class="brand-mark" src="/lirez-genesis/static/favicon.svg?v=1793534226" alt="">
+      <span class="brand-text"><b>LIREZ GENESIS</b><small>Mission Control</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+<a href="/lirez-genesis/" class="nav-link " title="Overview">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#grid"></use></svg><span class="nav-label">Overview</span><span class="nav-short">Overview</span>
+</a>
+<a href="/lirez-genesis/approvals/" class="nav-link " title="Approval center">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#seal"></use></svg><span class="nav-label">Approval center</span><span class="nav-short">Approvals</span>
+  <span class="nav-count" data-live="approvals">3</span>
+</a>
+      <div class="nav-title">Business</div>
+<a href="/lirez-genesis/agents/" class="nav-link on" title="The Swarm" aria-current="page">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#swarm"></use></svg><span class="nav-label">The Swarm</span><span class="nav-short">Swarm</span>
+</a>
+<a href="/lirez-genesis/experiments/" class="nav-link " title="Experiments">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#flask"></use></svg><span class="nav-label">Experiments</span><span class="nav-short">Experiments</span>
+</a>
+<a href="/lirez-genesis/evolution/" class="nav-link " title="Evolution">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#branch"></use></svg><span class="nav-label">Evolution</span><span class="nav-short">Evolution</span>
+</a>
+<a href="/lirez-genesis/proposals/" class="nav-link " title="Supervisor proposals">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#sparkles"></use></svg><span class="nav-label">Supervisor proposals</span><span class="nav-short">Proposals</span>
+  <span class="nav-count" data-live="proposals">3</span>
+</a>
+<a href="/lirez-genesis/ledger/" class="nav-link " title="Ledger">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#banknote"></use></svg><span class="nav-label">Ledger</span><span class="nav-short">Ledger</span>
+</a>
+      <div class="nav-title">System</div>
+<a href="/lirez-genesis/tasks/" class="nav-link " title="Task queue">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#list"></use></svg><span class="nav-label">Task queue</span><span class="nav-short">Tasks</span>
+</a>
+<a href="/lirez-genesis/models/" class="nav-link " title="Models &amp; resources">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#cpu"></use></svg><span class="nav-label">Models &amp; resources</span><span class="nav-short">Models</span>
+  <span class="nav-count" data-live="models" hidden>0</span>
+</a>
+<a href="/lirez-genesis/settings/" class="nav-link " title="Policies &amp; settings">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#sliders"></use></svg><span class="nav-label">Policies &amp; settings</span><span class="nav-short">Settings</span>
+</a>
+<a href="/lirez-genesis/audit/" class="nav-link " title="Audit trail">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#shield"></use></svg><span class="nav-label">Audit trail</span><span class="nav-short">Audit</span>
+</a>
+      <div class="nav-title">Sandbox</div>
+<a href="/lirez-genesis/simulation/" class="nav-link " title="Simulation">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#cube"></use></svg><span class="nav-label">Simulation</span><span class="nav-short">Sandbox</span>
+</a>
+    </nav>
+    <a class="side-foot" href="/lirez-genesis/models/" title="AI ready">
+      <span class="dot good"></span>
+      <span><b>AI ready</b><small>Claude subscription · v0.1.0</small></span>
+    </a>
+  </aside>
+  <div class="main">
+    <div class="demo-note" role="note">
+  <p><b>This is a demo. Every result, customer and dollar here is made up.</b>
+    The real LIREZ GENESIS runs privately on its owner's computer, where AI agents research and plan real business tests.
+    It never contacts anyone or spends money by itself: a person approves and performs every outside action.</p>
+  <p class="demo-small">Try the buttons. Your changes stay in this browser.
+    <button type="button" class="demo-reset" data-demo-reset hidden>Reset the demo</button></p>
+</div>
+<header class="toolbar">
+      <div class="swarm-state running" data-swarm-state="running"><span class="pulse"></span><span><span class="long">Swarm </span>running</span></div>
+      <div class="toolbar-actions">
+<form method="post" action="/swarm/cancel-queued" class="inline" data-confirm="Every queued and waiting task will be cancelled, and the agents they belong to will be paused." data-confirm-title="Cancel queued work?" data-confirm-ok="Cancel the work">
+  <button class="btn " type="submit" aria-label="Cancel queued work"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#xcircle"></use></svg><span class="long">Cancel queued work</span><span class="short"></span></button>
+</form>
+<form method="post" action="/swarm/pause" class="inline" data-swarm="yes">
+  <button class="btn " type="submit" aria-label="Pause swarm"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#pause"></use></svg><span class="long">Pause swarm</span><span class="short">Pause</span></button>
+</form>
+<form method="post" action="/swarm/stop" class="inline" data-swarm="yes" data-confirm="No new work will start, and running tasks halt at their next checkpoint. Nothing runs until you resume." data-confirm-title="Stop everything?" data-confirm-ok="Emergency stop" data-confirm-danger="yes">
+  <button class="btn danger solid" type="submit" aria-label="Emergency stop"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#stop"></use></svg><span class="long">Emergency stop</span><span class="short">Stop</span></button>
+</form>
+      </div>
+    </header>
+    <main class="content" id="main">
+<div class="page-head">
+  <div class="page-head-main">
+    <a class="crumb" href="/lirez-genesis/agents/"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#back"></use></svg>The Swarm</a>
+    <div class="title-row">
+      <span data-hero-self><span class="app-icon tint-0 lg" aria-hidden="true"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#doc"></use></svg></span></span>
+      <div>
+        <h1>Quill-2a</h1>
+        <div class="title-badges"><span class="badge good" title="Working through its experiment workflow.">active</span><span class="badge plain">Generation 2</span></div>
+      </div>
+    </div>
+    <p>Proposal First-Draft Sprint <span class="tag">v2</span> · Productized B2B service · child of <a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a></p>
+    <p class="small">Evaluation window started: all approved actions performed</p>
+    <p class="small muted mono">agt_a786b639970e</p>
+  </div>
+  <div class="page-head-actions">
+<form method="post" action="/agents/agt_a786b639970e/pause" class="inline">
+  <button class="btn " type="submit"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#pause"></use></svg><span>Pause agent</span></button>
+</form>
+  </div>
+</div>
+<nav class="subnav" aria-label="On this page">
+  <a href="#now">Now</a><a href="#strategy">Strategy</a><a href="#research">Research</a><a href="#decisions">Decisions</a><a href="#money">Money</a><a href="#history">History</a>
+</nav>
+<div class="grid g4">
+<div class="tile" data-tile="Net counted revenue">
+  <div class="k"><span class="k-icon green"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#banknote"></use></svg></span><span>Net counted revenue</span></div>
+  <div class="v">$0.00</div>
+  <div class="n">gross $0.00</div>
+</div>
+  <div class="tile"><div class="k"><span class="k-icon"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#info"></use></svg></span><span>Not counted</span></div>
+    <div class="pair"><span><svg class="bar-swatch" width="11" height="11" aria-hidden="true"><rect width="11" height="11" rx="3.5" fill="#c98500"/></svg> Unverified</span><b>$0.00</b></div>
+    <div class="pair"><span><svg class="bar-swatch" width="11" height="11" aria-hidden="true"><rect width="11" height="11" rx="3.5" fill="#9085e9"/><path d="M-1,3 l4,-4 M0,11 l11,-11 M8,12 l4,-4" stroke="#1c1c1e" stroke-width="1.6"/></svg> Projected</span><b>$0.00</b></div>
+    <div class="n">never counted as earnings</div></div>
+<div class="tile" data-tile="Known costs">
+  <div class="k"><span class="k-icon "><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#tag"></use></svg></span><span>Known costs</span></div>
+  <div class="v">$0.00</div>
+  <div class="n">incl. estimates</div>
+</div>
+<div class="tile" data-tile="Evidence quality">
+  <div class="k"><span class="k-icon blue"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#search"></use></svg></span><span>Evidence quality</span></div>
+  <div class="v">Medium</div>
+  <div class="n">1 reliable sources, 0 facts/observations, 1 customer responses</div>
+</div>
+</div>
+<div class="card" id="now">
+  <div class="card-head"><h2>Current experiment · <a href="/lirez-genesis/experiments/exp_ca3646b7067b/">iteration #1</a></h2><span class="badge info" title="">running</span></div>
+  <p class="small sub">Evaluation window running — record results as they arrive</p>
+  <div class="card-actions">
+<div class="progress">
+  <ol class="steps" aria-hidden="true">
+    <li class="step done" title="1 · Research"></li><li class="step done" title="2 · Form hypothesis"></li><li class="step done" title="3 · Assess feasibility"></li><li class="step done" title="4 · Design experiment"></li><li class="step done" title="4b · Supervisor review"></li><li class="step done" title="5–6 · Permissions &amp; approval"></li><li class="step done" title="7 · Execute permitted work"></li><li class="step now" title="8 · Record outcomes"></li><li class="step " title="9 · Evaluate"></li><li class="step " title="10 · Learn &amp; evolve"></li><li class="step " title="11 · Next step scheduled"></li>
+  </ol>
+  <p class="steps-caption"><b>8 · Record outcomes</b><span>Stage 8 of 11</span></p>
+  <details class="steps-all"><summary>All stages</summary><div class="details-body"><ol class="step-list">
+    <li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>1 · Research</li><li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>2 · Form hypothesis</li><li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>3 · Assess feasibility</li><li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>4 · Design experiment</li><li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>4b · Supervisor review</li><li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>5–6 · Permissions &amp; approval</li><li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>7 · Execute permitted work</li><li class="now"><span class="tick-box"></span>8 · Record outcomes</li><li class=""><span class="tick-box"></span>9 · Evaluate</li><li class=""><span class="tick-box"></span>10 · Learn &amp; evolve</li><li class=""><span class="tick-box"></span>11 · Next step scheduled</li>
+  </ol></div></details>
+</div>
+</div>
+  <hr>
+  <dl class="kv">
+    <dt>Evaluation window</dt><dd>2026-12-14 10:00 UTC → 2026-12-28 10:00 UTC (14 days: strategy sales cycle of 14 days (longer than the policy&#39;s 7-day window))</dd>
+    <dt>Survival policy</dt><dd>v1: at least $10.00 net provider verified / user confirmed revenue per window; misses: warning → review → retire</dd>
+  </dl>
+  <hr><h3>Actions</h3>
+  <div class="table-wrap"><table>
+    <tr><th>Action</th><th>Status</th><th>Detail</th><th></th></tr>
+    <tr><td>draft offer</td><td><span class="badge good" title="">completed</span></td><td class="small wrap">Internal action recorded.</td>
+      <td class="nowrap"></td></tr>
+    <tr><td>create sample deliverable</td><td><span class="badge good" title="">completed</span></td><td class="small wrap">Internal action recorded.</td>
+      <td class="nowrap"></td></tr>
+    <tr><td>send message</td><td><span class="badge good" title="">performed</span></td><td class="small wrap">Approved. LIREZ GENESIS does not send anything itself in Phase 1 — please carry out this action yourself using the prepared draft, then mark it as performed or not performed.
+[2026-12-14T10:00:00.000000Z] performed</td>
+      <td class="nowrap"></td></tr>
+  </table></div>
+</div>
+<div class="grid g2" id="strategy">
+  <div class="card">
+    <div class="card-head"><h2>Strategy</h2><span class="sub">immutable version 2</span></div>
+    <dl class="kv">
+      <dt>Hypothesis</dt><dd>Small consulting firms and agencies (2-20 people) will pay a fixed fee for a structured first draft of a client proposal delivered within 48 hours, because senior time spent drafting proposals is expensive and unbillable.</dd>
+      <dt>Target customer</dt><dd>Small IT and managed-service consultancies</dd>
+      <dt>Customer problem</dt><dd>Proposal writing consumes senior, unbillable hours and slows responses to prospects.</dd>
+      <dt>Offer</dt><dd>An editable, structured proposal first draft within 48 hours, built from the client&#39;s brief, notes and past proposals.</dd>
+      <dt>Revenue mechanism</dt><dd>Fixed fee per draft, paid by invoice or payment link before delivery.</dd>
+      <dt>Price hypothesis</dt><dd>$150 per draft
+<div class="scenario">
+  <div class="scenario-head"><b>What it would take</b> <span class="badge warn">Scenario, not a forecast</span></div>
+    <p class="small">This first test reaches up to 10 contacts at $150 each. 1 sale = $150, 2 sales = $300. Clearing the $10 survival target takes 1 sale. Reaching $500 a month takes 4 sales, or 4 of these 10 contacts. About 1 hour of your time per sale, or about 4 hours for $500 a month.</p>
+    <p class="small muted">Simple arithmetic from this offer&#39;s test price and time estimate. It does not predict how many people will buy. Before fees, refunds and taxes, and excludes time spent finding customers.</p>
+</div>
+</dd>
+      <dt>Channel</dt><dd>Personal outreach by you to people in your existing professional network</dd>
+      <dt>Delivery</dt><dd>AI-assisted drafting with your review; delivered as an editable document</dd>
+      <dt>Supporting evidence</dt><dd>None collected yet. To verify: how many proposals target firms write per month, how long each takes, and whether they already outsource writing.</dd>
+      <dt>Assumptions</dt><dd><ul class="small"><li>Target firms write at least two proposals a month</li><li>They will share a brief and a past proposal</li><li>A first draft saves them at least three hours</li><li>Confidentiality concerns can be handled with a simple agreement</li></ul></dd>
+      <dt>Required resources</dt><dd class="small">About 1 hour of your review time per order · A word processor · Local AI model (optional)</dd>
+      <dt>Success criteria</dt><dd><ul class="small"><li>At least one paid order of $10+ verified revenue</li><li>Three or more qualified replies (leading indicator only — not revenue)</li></ul></dd>
+      <dt>Permitted tools</dt><dd><span class="tag">local model call</span> <span class="tag">draft offer</span> <span class="tag">create sample deliverable</span> <span class="tag">prepare report</span> <span class="tag">send message</span> </dd>
+      <dt>Sales cycle</dt><dd>14 days</dd>
+      <dt>Created</dt><dd>2026-12-12 12:30 UTC: Limited replication after promotion (dec_d28ebdded83f). Changing only the target customer from &#34;Owners of small consulting, design and marketing agencies (2-20 staff) who write several proposals a month&#34; to &#34;Small IT and managed-service consultancies&#34; will improve verified results, holding everything else constant.</dd>
+    </dl>
+    <hr><h3>What changed from the parent</h3>
+    <p class="small"><b>target customer</b>: “Owners of small consulting, design and marketing agencies (2-20 staff) who write several proposals a month” → “Small IT and managed-service consultancies”</p>
+    <p class="small sub">Changing only the target customer from &#34;Owners of small consulting, design and marketing agencies (2-20 staff) who write several proposals a month&#34; to &#34;Small IT and managed-service consultancies&#34; will improve verified results, holding everything else constant.</p>
+  </div>
+  <div class="col">
+    <div class="card">
+      <div class="card-head"><h2>Lineage and controls</h2></div>
+      <p class="small">Parent: <a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a> · Children:
+        <span class="muted">none</span></p>
+      <hr>
+      <form method="post" action="/agents/agt_a786b639970e/variation" data-confirm="A child agent will be created that changes exactly one variable." data-confirm-title="Create a variation?" data-confirm-ok="Create child">
+        <label for="variation">Create a controlled variation (changes one variable)</label>
+        <div class="field-row"><select id="variation" name="variation"><option value="target_customer::Small architecture and engineering firms">target customer → Small architecture and engineering firms</option><option value="price_hypothesis::$99 per draft">price hypothesis → $99 per draft</option><option value="price_hypothesis::$250 per draft">price hypothesis → $250 per draft</option><option value="price_hypothesis::$400/month for up to 4 drafts">price hypothesis → $400/month for up to 4 drafts</option><option value="channel::One helpful post in a professional community that permits self-promotion">channel → One helpful post in a professional community that permits self-promotion</option></select>
+        <button class="btn" type="submit"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#branch"></use></svg><span>Create child</span></button></div>
+      </form>
+      <hr>
+      <form method="post" action="/agents/agt_a786b639970e/retire" data-confirm="It stops permanently, but its history is kept. You can reinstate it later with a logged reason." data-confirm-title="Retire this agent?" data-confirm-ok="Retire" data-confirm-danger="yes"><label for="retire-reason">Retire (stops execution; history is preserved)</label>
+        <div class="field-row"><input id="retire-reason" type="text" name="reason" placeholder="Reason (required)" required><button class="btn danger" type="submit"><span>Retire</span></button></div>
+      </form>
+    </div>
+    <div class="card">
+      <div class="card-head"><h2>Tasks</h2><a href="/lirez-genesis/tasks/">Queue</a></div>
+      <div class="table-wrap"><table>
+        <tr><th>Step</th><th>Status</th><th>Why / result</th><th>Updated</th></tr>
+        <tr><td class="nowrap">permission check</td><td><span class="badge good" title="">completed</span></td>
+          <td class="small wrap">all actions permitted
+            </td>
+          <td class="small nowrap">13d ago</td></tr>
+        <tr><td class="nowrap">execute</td><td><span class="badge good" title="">completed</span></td>
+          <td class="small wrap">actions handed off
+            </td>
+          <td class="small nowrap">13d ago</td></tr>
+        <tr><td class="nowrap">supervisor review</td><td><span class="badge good" title="">completed</span></td>
+          <td class="small wrap">supervisor review: proceed
+            </td>
+          <td class="small nowrap">14d ago</td></tr>
+        <tr><td class="nowrap">design experiment</td><td><span class="badge good" title="">completed</span></td>
+          <td class="small wrap">experiment materials drafted
+            </td>
+          <td class="small nowrap">14d ago</td></tr>
+        <tr><td class="nowrap">hypothesis</td><td><span class="badge good" title="">completed</span></td>
+          <td class="small wrap">hypothesis refined
+            </td>
+          <td class="small nowrap">14d ago</td></tr>
+        <tr><td class="nowrap">feasibility</td><td><span class="badge good" title="">completed</span></td>
+          <td class="small wrap">feasibility: proceed_low_confidence
+            </td>
+          <td class="small nowrap">14d ago</td></tr>
+        <tr><td class="nowrap">research</td><td><span class="badge good" title="">completed</span></td>
+          <td class="small wrap">supervisor web research saved 2 source(s)
+            </td>
+          <td class="small nowrap">14d ago</td></tr>
+      </table></div>
+    </div>
+  </div>
+</div>
+<div class="grid g2" id="research">
+  <div class="card">
+    <div class="card-head"><h2>Research sources</h2><span class="sub">2 saved</span></div>
+      <details><summary>IT consultancy bid survey (made-up source) <span class="tag">medium</span></summary><div class="details-body">
+        <p class="small"><a href="https://example.com/it-consultancy-bids" rel="noopener noreferrer nofollow" target="_blank">https://example.com/it-consultancy-bids</a> · web page · retrieved 2026-12-13 · added by system:supervisor</p>
+        <pre>We send four to six proposals a month, about nine pages each.</pre><p class="small sub">Found by the supervisor (Claude) via web search — check the page before relying on it.</p>
+      </div></details>
+      <details><summary>Engineer writing poll (made-up source) <span class="tag">low</span></summary><div class="details-body">
+        <p class="small"><a href="https://example.com/engineer-writing-poll" rel="noopener noreferrer nofollow" target="_blank">https://example.com/engineer-writing-poll</a> · web page · retrieved 2026-12-13 · added by system:supervisor</p>
+        <pre>I would rather rebuild a server than write another scope of work.</pre><p class="small sub">Found by the supervisor (Claude) via web search — check the page before relying on it.</p>
+      </div></details>
+    <details><summary><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#plus"></use></svg>Add a source</summary><div class="details-body">
+      <form method="post" action="/agents/agt_a786b639970e/sources">
+        <div class="form-grid">
+          <div class="full"><label>Title</label><input type="text" name="title" required></div>
+          <div class="full"><label>URL (optional)</label><input type="url" name="url" placeholder="https://"></div>
+          <div><label>Type</label><select name="source_type"><option value="web_page">web page</option><option value="document">document</option><option value="dataset">dataset</option><option value="conversation">conversation</option><option value="observation">observation</option><option value="other">other</option></select></div>
+          <div><label>Reliability</label><select name="reliability"><option>unknown</option><option>low</option><option>medium</option><option>high</option></select></div>
+          <div><label>Retrieved on</label><input type="date" name="retrieved_at"></div>
+          <div class="full"><label>Relevant passage or data (copy only what you need)</label><textarea name="excerpt"></textarea></div>
+          <div class="full"><label>Your notes</label><textarea name="notes"></textarea></div>
+        </div><button class="btn primary" type="submit"><span>Save source</span></button></form>
+    </div></details>
+  </div>
+  <div class="card">
+    <div class="card-head"><h2>Evidence</h2><span class="sub">facts, observations, responses and labelled interpretations</span></div>
+      <details><summary><span class="tag">Customer response</span> Firm C will send a brief once the simple agreement is signed.</summary><div class="details-body">
+        <pre>Firm C will send a brief once the simple agreement is signed.</pre><p class="small muted">2026-12-23 09:00 UTC · user:local · reliability medium</p>
+      </div></details>
+      <details><summary><span class="tag">Leading indicator (not revenue)</span> Two of six IT firms replied. Both asked about confidentiality.</summary><div class="details-body">
+        <pre>Two of six IT firms replied. Both asked about confidentiality.</pre><p class="small muted">2026-12-18 09:00 UTC · user:local · reliability medium · replies = 2.0</p>
+      </div></details>
+      <details><summary><span class="tag">Hypothesis (unverified)</span> Assumptions To Test:
+  • Owners trust a draft enough to share a past proposal
+  …</summary><div class="details-body">
+        <pre>Assumptions To Test:
+  • Owners trust a draft enough to share a past proposal
+  • 48 hours is fast enough to matter
+Cheapest Test: Ten personal messages with one strong sample attached.
+Disconfirming Signals:
+  • Everyone says &#39;nice idea&#39; and nobody sends a brief
+  • Owners only want a template
+Refined Hypothesis: At least one of ten agency owners who already know you will pay $150 for a first draft within 48 hours of sending their brief.</pre><p class="small muted">2026-12-13 09:03 UTC · agent:agt_a786b639970e · reliability unknown</p>
+      </div></details>
+      <details><summary><span class="tag">AI interpretation (not a fact)</span> Supervisor&#39;s reading of “IT consultancy bid survey (made-up source)”: IT proposa…</summary><div class="details-body">
+        <pre>Supervisor&#39;s reading of “IT consultancy bid survey (made-up source)”: IT proposals are longer and more frequent</pre><p class="small muted">2026-12-13 09:02 UTC · system:supervisor · reliability unknown</p>
+      </div></details>
+      <details><summary><span class="tag">AI interpretation (not a fact)</span> Supervisor&#39;s reading of “Engineer writing poll (made-up source)”: Engineers disl…</summary><div class="details-body">
+        <pre>Supervisor&#39;s reading of “Engineer writing poll (made-up source)”: Engineers dislike writing them</pre><p class="small muted">2026-12-13 09:02 UTC · system:supervisor · reliability unknown</p>
+      </div></details>
+    <details><summary><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#plus"></use></svg>Record evidence or a result</summary><div class="details-body">
+      <form method="post" action="/agents/agt_a786b639970e/evidence">
+        <div class="form-grid">
+          <div><label>Kind</label><select name="kind"><option value="customer_response">Customer response</option><option value="leading_indicator">Leading indicator (not revenue)</option><option value="observation">Observation</option><option value="fact">Fact (from a cited source)</option><option value="user_note">Your note</option></select></div>
+          <div><label>Reliability</label><select name="reliability"><option>unknown</option><option>low</option><option>medium</option><option>high</option></select></div>
+          <div><label>Source (required for facts)</label><select name="source_id"><option value="">—</option><option value="src_3cf862377651">IT consultancy bid survey (made-up sourc</option><option value="src_9c1cf220aa07">Engineer writing poll (made-up source)</option></select></div>
+          <div><label>Metric name (optional)</label><input type="text" name="metric_name" placeholder="e.g. replies"></div>
+          <div><label>Metric value</label><input type="number" step="any" name="metric_value"></div>
+          <div class="full"><label>What happened (no unnecessary personal details)</label><textarea name="content" required></textarea></div>
+        </div><button class="btn primary" type="submit"><span>Save evidence</span></button>
+        <p class="note">Payments are recorded in the <a href="/lirez-genesis/ledger/">Ledger</a>, not here. Replies and interest are leading indicators, never revenue.</p></form>
+    </div></details>
+  </div>
+</div>
+<div class="grid g2" id="decisions">
+  <div class="card">
+    <div class="card-head"><h2>Decisions</h2><span class="sub">policy version, metrics and reason recorded for each</span></div>
+      <details><summary>Creation <span class="badge warn" title="Waiting for you to approve activation.">awaiting approval</span><span class="muted small">2026-12-12 12:30 UTC</span></summary><div class="details-body">
+        <p class="small">Limited replication after promotion (dec_d28ebdded83f). Changing only the target customer from &#34;Owners of small consulting, design and marketing agencies (2-20 staff) who write several proposals a month&#34; to &#34;Small IT and managed-service consultancies&#34; will improve verified results, holding everything else constant.</p>
+        <pre>{
+  &#34;generation&#34;: 2,
+  &#34;mutation&#34;: {
+    &#34;changes&#34;: [
+      {
+        &#34;field&#34;: &#34;target_customer&#34;,
+        &#34;from&#34;: &#34;Owners of small consulting, design and marketing agencies (2-20 staff) who write several proposals a month&#34;,
+        &#34;to&#34;: &#34;Small IT and managed-service consultancies&#34;
+      }
+    ],
+    &#34;hypothesis&#34;: &#34;Changing only the target customer from \&#34;Owners of small consulting, design and marketing agencies (2-20 staff) who write several proposals a month\&#34; to \&#34;Small IT and managed-service consultancies\&#34; will improve verified results, holding everything else constant.&#34;,
+    &#34;parent_strategy_id&#34;: &#34;str_e4d1c42a2eed&#34;
+  }
+}</pre>
+      </div></details>
+  </div>
+  <div class="card">
+    <div class="card-head"><h2>Lessons learned</h2></div>
+    <div class="empty"><span class="empty-icon"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#sparkles"></use></svg></span><b>No lessons yet</b><span>Lessons are recorded after each evaluation.</span></div>
+  </div>
+</div>
+<div class="grid g2" id="money">
+  <div class="card">
+    <div class="card-head"><h2>Revenue records</h2><a href="/lirez-genesis/ledger/">Ledger</a></div>
+    <div class="empty"><span class="empty-icon"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#banknote"></use></svg></span><b>No revenue attributed to this agent</b><span>Revenue is only credited with recorded evidence of attribution.</span></div>
+  </div>
+  <div class="card">
+    <div class="card-head"><h2>Audit trail</h2><a href="/lirez-genesis/audit/?entity=agt_a786b639970e">Full trail</a></div>
+    <div class="table-wrap"><table>
+      <tr><td class="small nowrap">13d ago</td><td class="small">agent.status_changed</td><td class="small muted">system:core</td></tr><tr><td class="small nowrap">13d ago</td><td class="small">agent.status_changed</td><td class="small muted">system:core</td></tr><tr><td class="small nowrap">14d ago</td><td class="small">agent.status_changed</td><td class="small muted">system:core</td></tr><tr><td class="small nowrap">14d ago</td><td class="small">agent.status_changed</td><td class="small muted">system:core</td></tr><tr><td class="small nowrap">14d ago</td><td class="small">agent.status_changed</td><td class="small muted">user:local</td></tr><tr><td class="small nowrap">15d ago</td><td class="small">agent.created</td><td class="small muted">system:evolution</td></tr>
+    </table></div>
+  </div>
+</div>
+<div class="card" id="history">
+  <div class="card-head"><h2>Experiment history</h2></div>
+  <div class="table-wrap"><table><tr><th>#</th><th>Status</th><th>Outcome</th><th>Started</th><th>Summary</th></tr>
+    <tr><td><a href="/lirez-genesis/experiments/exp_ca3646b7067b/">#1</a></td><td><span class="badge info" title="">running</span></td><td></td><td class="small nowrap">2026-12-14 10:00 UTC</td><td class="small wrap"></td></tr>
+  </table></div>
+</div>
+    </main>
+  </div>
+</div>
+<div class="toasts" aria-live="polite">
+</div>
+<dialog class="sheet" id="confirm-sheet" aria-labelledby="sheet-title" aria-describedby="sheet-text">
+  <div class="sheet-icon"><span data-icon="ask"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#info"></use></svg></span><span data-icon="warn" hidden><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#warning"></use></svg></span></div>
+  <h2 id="sheet-title">Are you sure?</h2>
+  <p id="sheet-text"></p>
+  <div class="sheet-actions">
+    <button type="button" class="btn" data-sheet="cancel"><span>Keep as is</span></button>
+    <button type="button" class="btn primary" data-sheet="ok"><span>Continue</span></button>
+  </div>
+</dialog>
+<script src="/lirez-genesis/demo/demo.js?v=cadfd056"></script>
+<div id="page-end"></div>
+</body>
+</html>

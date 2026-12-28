@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<title>Models &amp; resources · LIREZ GENESIS (demo)</title>
+<meta name="description" content="Demo of LIREZ GENESIS, a control room for AI agents that test small business ideas. Every agent result, customer and dollar in this demo is made up.">
+<meta property="og:title" content="Models &amp; resources · LIREZ GENESIS (demo)">
+<meta property="og:description" content="Demo of LIREZ GENESIS, a control room for AI agents that test small business ideas. Every agent result, customer and dollar in this demo is made up.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mohamadiai.github.io/lirez-genesis/models/">
+<link rel="canonical" href="https://mohamadiai.github.io/lirez-genesis/models/">
+<link rel="stylesheet" href="/lirez-genesis/demo/demo.css?v=cadfd056">
+
+<link rel="icon" href="/lirez-genesis/static/favicon.svg?v=1793534226" type="image/svg+xml">
+<link rel="stylesheet" href="/lirez-genesis/static/style.css?v=1793534226">
+<link rel="expect" href="#page-end" blocking="render">
+<script src="/lirez-genesis/static/boot.js?v=1793534226"></script>
+<script src="/lirez-genesis/static/app.js?v=1793534226" defer></script>
+</head>
+<body data-page="models" class="swarm-running">
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="/lirez-genesis/" aria-label="LIREZ GENESIS, Mission Control">
+      <img class="brand-mark" src="/lirez-genesis/static/favicon.svg?v=1793534226" alt="">
+      <span class="brand-text"><b>LIREZ GENESIS</b><small>Mission Control</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+<a href="/lirez-genesis/" class="nav-link " title="Overview">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#grid"></use></svg><span class="nav-label">Overview</span><span class="nav-short">Overview</span>
+</a>
+<a href="/lirez-genesis/approvals/" class="nav-link " title="Approval center">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#seal"></use></svg><span class="nav-label">Approval center</span><span class="nav-short">Approvals</span>
+  <span class="nav-count" data-live="approvals">3</span>
+</a>
+      <div class="nav-title">Business</div>
+<a href="/lirez-genesis/agents/" class="nav-link " title="The Swarm">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#swarm"></use></svg><span class="nav-label">The Swarm</span><span class="nav-short">Swarm</span>
+</a>
+<a href="/lirez-genesis/experiments/" class="nav-link " title="Experiments">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#flask"></use></svg><span class="nav-label">Experiments</span><span class="nav-short">Experiments</span>
+</a>
+<a href="/lirez-genesis/evolution/" class="nav-link " title="Evolution">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#branch"></use></svg><span class="nav-label">Evolution</span><span class="nav-short">Evolution</span>
+</a>
+<a href="/lirez-genesis/proposals/" class="nav-link " title="Supervisor proposals">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#sparkles"></use></svg><span class="nav-label">Supervisor proposals</span><span class="nav-short">Proposals</span>
+  <span class="nav-count" data-live="proposals">3</span>
+</a>
+<a href="/lirez-genesis/ledger/" class="nav-link " title="Ledger">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#banknote"></use></svg><span class="nav-label">Ledger</span><span class="nav-short">Ledger</span>
+</a>
+      <div class="nav-title">System</div>
+<a href="/lirez-genesis/tasks/" class="nav-link " title="Task queue">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#list"></use></svg><span class="nav-label">Task queue</span><span class="nav-short">Tasks</span>
+</a>
+<a href="/lirez-genesis/models/" class="nav-link on" title="Models &amp; resources" aria-current="page">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#cpu"></use></svg><span class="nav-label">Models &amp; resources</span><span class="nav-short">Models</span>
+  <span class="nav-count" data-live="models" hidden>0</span>
+</a>
+<a href="/lirez-genesis/settings/" class="nav-link " title="Policies &amp; settings">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#sliders"></use></svg><span class="nav-label">Policies &amp; settings</span><span class="nav-short">Settings</span>
+</a>
+<a href="/lirez-genesis/audit/" class="nav-link " title="Audit trail">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#shield"></use></svg><span class="nav-label">Audit trail</span><span class="nav-short">Audit</span>
+</a>
+      <div class="nav-title">Sandbox</div>
+<a href="/lirez-genesis/simulation/" class="nav-link " title="Simulation">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#cube"></use></svg><span class="nav-label">Simulation</span><span class="nav-short">Sandbox</span>
+</a>
+    </nav>
+    <a class="side-foot" href="/lirez-genesis/models/" title="AI ready">
+      <span class="dot good"></span>
+      <span><b>AI ready</b><small>Claude subscription · v0.1.0</small></span>
+    </a>
+  </aside>
+  <div class="main">
+    <div class="demo-note" role="note">
+  <p><b>This is a demo. Every result, customer and dollar here is made up.</b>
+    The real LIREZ GENESIS runs privately on its owner's computer, where AI agents research and plan real business tests.
+    It never contacts anyone or spends money by itself: a person approves and performs every outside action.</p>
+  <p class="demo-small">Try the buttons. Your changes stay in this browser.
+    <button type="button" class="demo-reset" data-demo-reset hidden>Reset the demo</button></p>
+</div>
+<header class="toolbar">
+      <div class="swarm-state running" data-swarm-state="running"><span class="pulse"></span><span><span class="long">Swarm </span>running</span></div>
+      <div class="toolbar-actions">
+<form method="post" action="/swarm/cancel-queued" class="inline" data-confirm="Every queued and waiting task will be cancelled, and the agents they belong to will be paused." data-confirm-title="Cancel queued work?" data-confirm-ok="Cancel the work">
+  <button class="btn " type="submit" aria-label="Cancel queued work"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#xcircle"></use></svg><span class="long">Cancel queued work</span><span class="short"></span></button>
+</form>
+<form method="post" action="/swarm/pause" class="inline" data-swarm="yes">
+  <button class="btn " type="submit" aria-label="Pause swarm"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#pause"></use></svg><span class="long">Pause swarm</span><span class="short">Pause</span></button>
+</form>
+<form method="post" action="/swarm/stop" class="inline" data-swarm="yes" data-confirm="No new work will start, and running tasks halt at their next checkpoint. Nothing runs until you resume." data-confirm-title="Stop everything?" data-confirm-ok="Emergency stop" data-confirm-danger="yes">
+  <button class="btn danger solid" type="submit" aria-label="Emergency stop"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#stop"></use></svg><span class="long">Emergency stop</span><span class="short">Stop</span></button>
+</form>
+      </div>
+    </header>
+    <main class="content" id="main">
+<div class="page-head"><div class="page-head-main"><h1>Models &amp; resources</h1>
+  <p>Agents share AI through a queue. Plain code, not AI, handles scheduling, accounting, permissions and evolution decisions, so the system keeps working when no model is available.</p></div></div>
+<div class="grid g3">
+  <div class="card">
+    <div class="card-head"><h2>Claude (your subscription)</h2>
+      <span class="badge good">available</span></div>
+    <dl class="kv"><dt>Model</dt><dd class="mono">plan default</dd><dt>Paid</dt><dd>no API charge</dd>
+      </dl>
+    <p class="note">Signed in with a Claude plan.</p>
+  </div>
+  <div class="card">
+    <div class="card-head"><h2>Ollama (local)</h2>
+      <span class="badge good">available</span></div>
+    <dl class="kv"><dt>Model</dt><dd class="mono">qwen3:4b</dd><dt>Paid</dt><dd>no API charge</dd>
+      <dt>Installed</dt><dd class="small">qwen3:4b</dd></dl>
+    <p class="note">Ready. Runs on your own computer.</p>
+  </div>
+  <div class="card">
+    <div class="card-head"><h2>Claude API (pay per token)</h2>
+      <span class="badge muted">disabled</span></div>
+    <dl class="kv"><dt>Model</dt><dd class="mono">claude-opus-5-5</dd><dt>Paid</dt><dd>yes, billed per token</dd>
+      </dl>
+    <p class="note">Disabled (default). Cloud AI is only used if you enable it in .env and authorise spending.</p>
+  </div>
+</div>
+<div class="grid g2">
+  <div class="card">
+    <div class="card-head"><h2>Routing and limits</h2></div>
+    <dl class="kv">
+      <dt>Mode</dt><dd><b>claude subscription</b></dd>
+      <dt>Claude subscription</dt><dd>in use · 60 calls/day cap</dd>
+      <dt>API cloud use</dt><dd>disabled (default); budget: zero-spend</dd>
+      <dt>Spend this month</dt><dd>$0.00 of $0.00 limit</dd>
+      <dt>Workers</dt><dd>2 concurrent tasks</dd>
+      <dt>Model concurrency</dt><dd>local 1 · cloud 1 (in flight: 0 / 0)</dd>
+      <dt>Rate limit</dt><dd>60 model calls per hour</dd>
+      <dt>Local timeout</dt><dd>180 s · context 4096 tokens · keep-alive 10m</dd>
+    </dl>
+  </div>
+  <div class="card">
+    <div class="card-head"><h2>Using your Claude subscription</h2>
+      <span class="badge good">active</span></div>
+    <p class="small sub"><b>Claude is the supervisor.</b> It researches the public web (read-only), reviews every experiment plan before it reaches you,
+      diagnoses failed experiments, and periodically reviews the whole system to propose code changes and new strategies
+      (see <a href="/lirez-genesis/proposals/">Supervisor proposals</a>). <b>The local model is the worker</b> for routine drafting and summaries; until one is installed, Claude covers those too.</p>
+    <p class="small sub">Claude Code runs locked down: it can never run commands, change files or spend money. Calls share the usage allowance you use when chatting with Claude. LIREZ GENESIS never reads or stores your sign-in. To sign in or check, run in Terminal:</p>
+    <div class="card-actions"><div class="copyable"><pre>./lirez claude-login
+./lirez claude-test</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div></div>
+  </div>
+</div>
+<div class="grid g2">
+  <div class="card">
+    <div class="card-head"><h2>Setting up a local model</h2><span class="sub">optional</span></div>
+    <p class="small sub">Ollama is a free app that runs AI models on your own computer. A model is a multi-gigabyte download, so LIREZ GENESIS never downloads one
+      for you. If you decide to, run this in Terminal (about 2.5 GB):</p>
+    <div class="card-actions"><div class="copyable"><pre>ollama pull qwen3:4b</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div></div>
+    <p class="note">Then nothing else is needed. Waiting steps resume automatically within about 30 seconds. To use a
+      different model, set <code>GENESIS_LOCAL_MODEL</code> in <code>.env</code> and restart.</p>
+  </div>
+  <div class="card">
+    <div class="card-head"><h2>Waiting for a model</h2></div>
+    <div class="empty"><span class="empty-icon"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span><b>Nothing waiting</b></div>
+  </div>
+</div>
+<div class="card">
+  <div class="card-head"><h2>Model calls</h2><span class="sub">costs are estimates from token counts</span></div>
+  <div class="chips"><span class="chip">claude-subscription · error × 1 · $0.00 · avg 0.0 s</span><span class="chip">claude-subscription · success × 36 · $0.00 · avg 98.1 s</span><span class="chip">ollama · success × 34 · $0.00 · avg 24.2 s</span></div><hr>
+  <div class="table-wrap"><table>
+    <tr><th>When</th><th>Provider</th><th>Purpose</th><th>Agent</th><th>Status</th><th class="num">Tokens in/out</th><th class="num">Cost</th><th class="num">Time</th><th>Error / note</th></tr>
+    <tr><td class="small nowrap">6h ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">system review</td>
+      <td><span class="muted">—</span></td><td><span class="badge good" title="">success</span></td><td class="num">24297 / 894</td>
+      <td class="num">$0.00</td><td class="num">262.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">18h ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">supervisor review</td>
+      <td><a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a></td><td><span class="badge good" title="">success</span></td><td class="num">2200 / 249</td>
+      <td class="num">$0.00</td><td class="num">40.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">18h ago</td><td>ollama<div class="cell-sub mono">qwen3:4b</div></td><td class="nowrap">design experiment</td>
+      <td><a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a></td><td><span class="badge good" title="">success</span></td><td class="num">1078 / 316</td>
+      <td class="num">$0.00</td><td class="num">33.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">18h ago</td><td>ollama<div class="cell-sub mono">qwen3:4b</div></td><td class="nowrap">learn</td>
+      <td><a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a></td><td><span class="badge good" title="">success</span></td><td class="num">872 / 90</td>
+      <td class="num">$0.00</td><td class="num">10.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">2d ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">supervisor review</td>
+      <td><a href="/lirez-genesis/agents/agt_579868f4fb9d/">Lookout</a></td><td><span class="badge good" title="">success</span></td><td class="num">1839 / 350</td>
+      <td class="num">$0.00</td><td class="num">40.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">2d ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">supervisor review</td>
+      <td><a href="/lirez-genesis/agents/agt_de1cdaf5fd22/">Gearwright</a></td><td><span class="badge good" title="">success</span></td><td class="num">2069 / 232</td>
+      <td class="num">$0.00</td><td class="num">40.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">2d ago</td><td>ollama<div class="cell-sub mono">qwen3:4b</div></td><td class="nowrap">design experiment</td>
+      <td><a href="/lirez-genesis/agents/agt_579868f4fb9d/">Lookout</a></td><td><span class="badge good" title="">success</span></td><td class="num">1006 / 266</td>
+      <td class="num">$0.00</td><td class="num">33.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">2d ago</td><td>ollama<div class="cell-sub mono">qwen3:4b</div></td><td class="nowrap">design experiment</td>
+      <td><a href="/lirez-genesis/agents/agt_de1cdaf5fd22/">Gearwright</a></td><td><span class="badge good" title="">success</span></td><td class="num">1082 / 298</td>
+      <td class="num">$0.00</td><td class="num">33.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">2d ago</td><td>ollama<div class="cell-sub mono">qwen3:4b</div></td><td class="nowrap">learn</td>
+      <td><a href="/lirez-genesis/agents/agt_579868f4fb9d/">Lookout</a></td><td><span class="badge good" title="">success</span></td><td class="num">698 / 86</td>
+      <td class="num">$0.00</td><td class="num">10.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">2d ago</td><td>ollama<div class="cell-sub mono">qwen3:4b</div></td><td class="nowrap">learn</td>
+      <td><a href="/lirez-genesis/agents/agt_de1cdaf5fd22/">Gearwright</a></td><td><span class="badge good" title="">success</span></td><td class="num">795 / 97</td>
+      <td class="num">$0.00</td><td class="num">10.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">5d ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">supervisor review</td>
+      <td><a href="/lirez-genesis/agents/agt_bdebaad4fa4b/">Prospector</a></td><td><span class="badge good" title="">success</span></td><td class="num">1707 / 210</td>
+      <td class="num">$0.00</td><td class="num">40.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">5d ago</td><td>ollama<div class="cell-sub mono">qwen3:4b</div></td><td class="nowrap">design experiment</td>
+      <td><a href="/lirez-genesis/agents/agt_bdebaad4fa4b/">Prospector</a></td><td><span class="badge good" title="">success</span></td><td class="num">898 / 250</td>
+      <td class="num">$0.00</td><td class="num">33.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">5d ago</td><td>ollama<div class="cell-sub mono">qwen3:4b</div></td><td class="nowrap">learn</td>
+      <td><a href="/lirez-genesis/agents/agt_bdebaad4fa4b/">Prospector</a></td><td><span class="badge good" title="">success</span></td><td class="num">705 / 87</td>
+      <td class="num">$0.00</td><td class="num">10.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">5d ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">failure diagnosis</td>
+      <td><span class="muted">—</span></td><td><span class="badge good" title="">success</span></td><td class="num">1216 / 275</td>
+      <td class="num">$0.00</td><td class="num">56.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">7d ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">system review</td>
+      <td><span class="muted">—</span></td><td><span class="badge good" title="">success</span></td><td class="num">24094 / 81</td>
+      <td class="num">$0.00</td><td class="num">262.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">14d ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">supervisor review</td>
+      <td><a href="/lirez-genesis/agents/agt_a786b639970e/">Quill-2a</a></td><td><span class="badge good" title="">success</span></td><td class="num">1620 / 249</td>
+      <td class="num">$0.00</td><td class="num">40.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">14d ago</td><td>ollama<div class="cell-sub mono">qwen3:4b</div></td><td class="nowrap">design experiment</td>
+      <td><a href="/lirez-genesis/agents/agt_a786b639970e/">Quill-2a</a></td><td><span class="badge good" title="">success</span></td><td class="num">764 / 316</td>
+      <td class="num">$0.00</td><td class="num">33.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">14d ago</td><td>ollama<div class="cell-sub mono">qwen3:4b</div></td><td class="nowrap">hypothesis</td>
+      <td><a href="/lirez-genesis/agents/agt_a786b639970e/">Quill-2a</a></td><td><span class="badge good" title="">success</span></td><td class="num">771 / 174</td>
+      <td class="num">$0.00</td><td class="num">18.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">14d ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">web research</td>
+      <td><a href="/lirez-genesis/agents/agt_a786b639970e/">Quill-2a</a></td><td><span class="badge good" title="">success</span></td><td class="num">21769 / 352</td>
+      <td class="num">$0.00</td><td class="num">147.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">14d ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">system review</td>
+      <td><span class="muted">—</span></td><td><span class="badge good" title="">success</span></td><td class="num">24111 / 172</td>
+      <td class="num">$0.00</td><td class="num">262.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">15d ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">supervisor review</td>
+      <td><a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a></td><td><span class="badge good" title="">success</span></td><td class="num">2099 / 249</td>
+      <td class="num">$0.00</td><td class="num">40.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">15d ago</td><td>ollama<div class="cell-sub mono">qwen3:4b</div></td><td class="nowrap">design experiment</td>
+      <td><a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a></td><td><span class="badge good" title="">success</span></td><td class="num">996 / 316</td>
+      <td class="num">$0.00</td><td class="num">33.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">15d ago</td><td>ollama<div class="cell-sub mono">qwen3:4b</div></td><td class="nowrap">learn</td>
+      <td><a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a></td><td><span class="badge good" title="">success</span></td><td class="num">855 / 90</td>
+      <td class="num">$0.00</td><td class="num">10.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">19d ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">failure diagnosis</td>
+      <td><span class="muted">—</span></td><td><span class="badge good" title="">success</span></td><td class="num">1412 / 146</td>
+      <td class="num">$0.00</td><td class="num">56.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">22d ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">system review</td>
+      <td><span class="muted">—</span></td><td><span class="badge good" title="">success</span></td><td class="num">23609 / 81</td>
+      <td class="num">$0.00</td><td class="num">262.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">23d ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">supervisor review</td>
+      <td><a href="/lirez-genesis/agents/agt_579868f4fb9d/">Lookout</a></td><td><span class="badge good" title="">success</span></td><td class="num">1853 / 350</td>
+      <td class="num">$0.00</td><td class="num">40.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">23d ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">supervisor review</td>
+      <td><a href="/lirez-genesis/agents/agt_579868f4fb9d/">Lookout</a></td><td><span class="badge critical" title="">error</span></td><td class="num">— / —</td>
+      <td class="num">$0.00</td><td class="num">0.0 s</td><td class="small wrap">Claude did not answer within 240 seconds. The step will be tried again.</td></tr><tr><td class="small nowrap">23d ago</td><td>ollama<div class="cell-sub mono">qwen3:4b</div></td><td class="nowrap">design experiment</td>
+      <td><a href="/lirez-genesis/agents/agt_579868f4fb9d/">Lookout</a></td><td><span class="badge good" title="">success</span></td><td class="num">1019 / 266</td>
+      <td class="num">$0.00</td><td class="num">33.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">23d ago</td><td>ollama<div class="cell-sub mono">qwen3:4b</div></td><td class="nowrap">learn</td>
+      <td><a href="/lirez-genesis/agents/agt_579868f4fb9d/">Lookout</a></td><td><span class="badge good" title="">success</span></td><td class="num">721 / 86</td>
+      <td class="num">$0.00</td><td class="num">10.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">23d ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">failure diagnosis</td>
+      <td><span class="muted">—</span></td><td><span class="badge good" title="">success</span></td><td class="num">1347 / 153</td>
+      <td class="num">$0.00</td><td class="num">56.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">26d ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">supervisor review</td>
+      <td><a href="/lirez-genesis/agents/agt_de1cdaf5fd22/">Gearwright</a></td><td><span class="badge good" title="">success</span></td><td class="num">1914 / 232</td>
+      <td class="num">$0.00</td><td class="num">40.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">26d ago</td><td>ollama<div class="cell-sub mono">qwen3:4b</div></td><td class="nowrap">design experiment</td>
+      <td><a href="/lirez-genesis/agents/agt_de1cdaf5fd22/">Gearwright</a></td><td><span class="badge good" title="">success</span></td><td class="num">971 / 298</td>
+      <td class="num">$0.00</td><td class="num">33.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">26d ago</td><td>ollama<div class="cell-sub mono">qwen3:4b</div></td><td class="nowrap">learn</td>
+      <td><a href="/lirez-genesis/agents/agt_de1cdaf5fd22/">Gearwright</a></td><td><span class="badge good" title="">success</span></td><td class="num">758 / 97</td>
+      <td class="num">$0.00</td><td class="num">10.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">26d ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">failure diagnosis</td>
+      <td><span class="muted">—</span></td><td><span class="badge good" title="">success</span></td><td class="num">1277 / 151</td>
+      <td class="num">$0.00</td><td class="num">56.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">27d ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">supervisor review</td>
+      <td><a href="/lirez-genesis/agents/agt_e0a41ffae82e/">Ledgerleaf</a></td><td><span class="badge good" title="">success</span></td><td class="num">1757 / 174</td>
+      <td class="num">$0.00</td><td class="num">40.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">27d ago</td><td>ollama<div class="cell-sub mono">qwen3:4b</div></td><td class="nowrap">design experiment</td>
+      <td><a href="/lirez-genesis/agents/agt_e0a41ffae82e/">Ledgerleaf</a></td><td><span class="badge good" title="">success</span></td><td class="num">955 / 213</td>
+      <td class="num">$0.00</td><td class="num">33.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">28d ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">failure diagnosis</td>
+      <td><span class="muted">—</span></td><td><span class="badge good" title="">success</span></td><td class="num">1326 / 133</td>
+      <td class="num">$0.00</td><td class="num">56.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">29d ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">system review</td>
+      <td><span class="muted">—</span></td><td><span class="badge good" title="">success</span></td><td class="num">23198 / 161</td>
+      <td class="num">$0.00</td><td class="num">262.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">30d ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">supervisor review</td>
+      <td><a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a></td><td><span class="badge good" title="">success</span></td><td class="num">1935 / 249</td>
+      <td class="num">$0.00</td><td class="num">40.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">30d ago</td><td>ollama<div class="cell-sub mono">qwen3:4b</div></td><td class="nowrap">design experiment</td>
+      <td><a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a></td><td><span class="badge good" title="">success</span></td><td class="num">891 / 316</td>
+      <td class="num">$0.00</td><td class="num">33.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">30d ago</td><td>ollama<div class="cell-sub mono">qwen3:4b</div></td><td class="nowrap">learn</td>
+      <td><a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a></td><td><span class="badge good" title="">success</span></td><td class="num">796 / 90</td>
+      <td class="num">$0.00</td><td class="num">10.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">33d ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">supervisor review</td>
+      <td><a href="/lirez-genesis/agents/agt_579868f4fb9d/">Lookout</a></td><td><span class="badge good" title="">success</span></td><td class="num">1697 / 350</td>
+      <td class="num">$0.00</td><td class="num">40.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">33d ago</td><td>ollama<div class="cell-sub mono">qwen3:4b</div></td><td class="nowrap">design experiment</td>
+      <td><a href="/lirez-genesis/agents/agt_579868f4fb9d/">Lookout</a></td><td><span class="badge good" title="">success</span></td><td class="num">863 / 266</td>
+      <td class="num">$0.00</td><td class="num">33.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">33d ago</td><td>ollama<div class="cell-sub mono">qwen3:4b</div></td><td class="nowrap">learn</td>
+      <td><a href="/lirez-genesis/agents/agt_579868f4fb9d/">Lookout</a></td><td><span class="badge good" title="">success</span></td><td class="num">713 / 86</td>
+      <td class="num">$0.00</td><td class="num">10.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">36d ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">supervisor review</td>
+      <td><a href="/lirez-genesis/agents/agt_e0a41ffae82e/">Ledgerleaf</a></td><td><span class="badge good" title="">success</span></td><td class="num">1664 / 174</td>
+      <td class="num">$0.00</td><td class="num">40.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">36d ago</td><td>ollama<div class="cell-sub mono">qwen3:4b</div></td><td class="nowrap">design experiment</td>
+      <td><a href="/lirez-genesis/agents/agt_e0a41ffae82e/">Ledgerleaf</a></td><td><span class="badge good" title="">success</span></td><td class="num">861 / 213</td>
+      <td class="num">$0.00</td><td class="num">33.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">36d ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">system review</td>
+      <td><span class="muted">—</span></td><td><span class="badge good" title="">success</span></td><td class="num">23028 / 209</td>
+      <td class="num">$0.00</td><td class="num">262.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">36d ago</td><td>ollama<div class="cell-sub mono">qwen3:4b</div></td><td class="nowrap">learn</td>
+      <td><a href="/lirez-genesis/agents/agt_e0a41ffae82e/">Ledgerleaf</a></td><td><span class="badge good" title="">success</span></td><td class="num">661 / 86</td>
+      <td class="num">$0.00</td><td class="num">10.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">36d ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">failure diagnosis</td>
+      <td><span class="muted">—</span></td><td><span class="badge good" title="">success</span></td><td class="num">1139 / 138</td>
+      <td class="num">$0.00</td><td class="num">56.6 s</td><td class="small wrap"></td></tr><tr><td class="small nowrap">42d ago</td><td>claude-subscription<div class="cell-sub mono">plan default</div></td><td class="nowrap">supervisor review</td>
+      <td><a href="/lirez-genesis/agents/agt_de1cdaf5fd22/">Gearwright</a></td><td><span class="badge good" title="">success</span></td><td class="num">1730 / 232</td>
+      <td class="num">$0.00</td><td class="num">40.6 s</td><td class="small wrap"></td></tr>
+  </table></div>
+</div>
+    </main>
+  </div>
+</div>
+<div class="toasts" aria-live="polite">
+</div>
+<dialog class="sheet" id="confirm-sheet" aria-labelledby="sheet-title" aria-describedby="sheet-text">
+  <div class="sheet-icon"><span data-icon="ask"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#info"></use></svg></span><span data-icon="warn" hidden><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#warning"></use></svg></span></div>
+  <h2 id="sheet-title">Are you sure?</h2>
+  <p id="sheet-text"></p>
+  <div class="sheet-actions">
+    <button type="button" class="btn" data-sheet="cancel"><span>Keep as is</span></button>
+    <button type="button" class="btn primary" data-sheet="ok"><span>Continue</span></button>
+  </div>
+</dialog>
+<script src="/lirez-genesis/demo/demo.js?v=cadfd056"></script>
+<div id="page-end"></div>
+</body>
+</html>

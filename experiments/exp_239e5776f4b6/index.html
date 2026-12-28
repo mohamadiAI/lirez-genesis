@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<title>Experiment #2 · Ledgerleaf · LIREZ GENESIS (demo)</title>
+<meta name="description" content="Demo of LIREZ GENESIS, a control room for AI agents that test small business ideas. Every agent result, customer and dollar in this demo is made up.">
+<meta property="og:title" content="Experiment #2 · Ledgerleaf · LIREZ GENESIS (demo)">
+<meta property="og:description" content="Demo of LIREZ GENESIS, a control room for AI agents that test small business ideas. Every agent result, customer and dollar in this demo is made up.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mohamadiai.github.io/lirez-genesis/experiments/exp_239e5776f4b6/">
+<link rel="canonical" href="https://mohamadiai.github.io/lirez-genesis/experiments/exp_239e5776f4b6/">
+<link rel="stylesheet" href="/lirez-genesis/demo/demo.css?v=cadfd056">
+
+<link rel="icon" href="/lirez-genesis/static/favicon.svg?v=1793534226" type="image/svg+xml">
+<link rel="stylesheet" href="/lirez-genesis/static/style.css?v=1793534226">
+<link rel="expect" href="#page-end" blocking="render">
+<script src="/lirez-genesis/static/boot.js?v=1793534226"></script>
+<script src="/lirez-genesis/static/app.js?v=1793534226" defer></script>
+</head>
+<body data-page="experiments/exp_239e5776f4b6" class="swarm-running">
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="/lirez-genesis/" aria-label="LIREZ GENESIS, Mission Control">
+      <img class="brand-mark" src="/lirez-genesis/static/favicon.svg?v=1793534226" alt="">
+      <span class="brand-text"><b>LIREZ GENESIS</b><small>Mission Control</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+<a href="/lirez-genesis/" class="nav-link " title="Overview">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#grid"></use></svg><span class="nav-label">Overview</span><span class="nav-short">Overview</span>
+</a>
+<a href="/lirez-genesis/approvals/" class="nav-link " title="Approval center">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#seal"></use></svg><span class="nav-label">Approval center</span><span class="nav-short">Approvals</span>
+  <span class="nav-count" data-live="approvals">3</span>
+</a>
+      <div class="nav-title">Business</div>
+<a href="/lirez-genesis/agents/" class="nav-link " title="The Swarm">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#swarm"></use></svg><span class="nav-label">The Swarm</span><span class="nav-short">Swarm</span>
+</a>
+<a href="/lirez-genesis/experiments/" class="nav-link on" title="Experiments" aria-current="page">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#flask"></use></svg><span class="nav-label">Experiments</span><span class="nav-short">Experiments</span>
+</a>
+<a href="/lirez-genesis/evolution/" class="nav-link " title="Evolution">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#branch"></use></svg><span class="nav-label">Evolution</span><span class="nav-short">Evolution</span>
+</a>
+<a href="/lirez-genesis/proposals/" class="nav-link " title="Supervisor proposals">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#sparkles"></use></svg><span class="nav-label">Supervisor proposals</span><span class="nav-short">Proposals</span>
+  <span class="nav-count" data-live="proposals">3</span>
+</a>
+<a href="/lirez-genesis/ledger/" class="nav-link " title="Ledger">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#banknote"></use></svg><span class="nav-label">Ledger</span><span class="nav-short">Ledger</span>
+</a>
+      <div class="nav-title">System</div>
+<a href="/lirez-genesis/tasks/" class="nav-link " title="Task queue">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#list"></use></svg><span class="nav-label">Task queue</span><span class="nav-short">Tasks</span>
+</a>
+<a href="/lirez-genesis/models/" class="nav-link " title="Models &amp; resources">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#cpu"></use></svg><span class="nav-label">Models &amp; resources</span><span class="nav-short">Models</span>
+  <span class="nav-count" data-live="models" hidden>0</span>
+</a>
+<a href="/lirez-genesis/settings/" class="nav-link " title="Policies &amp; settings">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#sliders"></use></svg><span class="nav-label">Policies &amp; settings</span><span class="nav-short">Settings</span>
+</a>
+<a href="/lirez-genesis/audit/" class="nav-link " title="Audit trail">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#shield"></use></svg><span class="nav-label">Audit trail</span><span class="nav-short">Audit</span>
+</a>
+      <div class="nav-title">Sandbox</div>
+<a href="/lirez-genesis/simulation/" class="nav-link " title="Simulation">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#cube"></use></svg><span class="nav-label">Simulation</span><span class="nav-short">Sandbox</span>
+</a>
+    </nav>
+    <a class="side-foot" href="/lirez-genesis/models/" title="AI ready">
+      <span class="dot good"></span>
+      <span><b>AI ready</b><small>Claude subscription · v0.1.0</small></span>
+    </a>
+  </aside>
+  <div class="main">
+    <div class="demo-note" role="note">
+  <p><b>This is a demo. Every result, customer and dollar here is made up.</b>
+    The real LIREZ GENESIS runs privately on its owner's computer, where AI agents research and plan real business tests.
+    It never contacts anyone or spends money by itself: a person approves and performs every outside action.</p>
+  <p class="demo-small">Try the buttons. Your changes stay in this browser.
+    <button type="button" class="demo-reset" data-demo-reset hidden>Reset the demo</button></p>
+</div>
+<header class="toolbar">
+      <div class="swarm-state running" data-swarm-state="running"><span class="pulse"></span><span><span class="long">Swarm </span>running</span></div>
+      <div class="toolbar-actions">
+<form method="post" action="/swarm/cancel-queued" class="inline" data-confirm="Every queued and waiting task will be cancelled, and the agents they belong to will be paused." data-confirm-title="Cancel queued work?" data-confirm-ok="Cancel the work">
+  <button class="btn " type="submit" aria-label="Cancel queued work"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#xcircle"></use></svg><span class="long">Cancel queued work</span><span class="short"></span></button>
+</form>
+<form method="post" action="/swarm/pause" class="inline" data-swarm="yes">
+  <button class="btn " type="submit" aria-label="Pause swarm"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#pause"></use></svg><span class="long">Pause swarm</span><span class="short">Pause</span></button>
+</form>
+<form method="post" action="/swarm/stop" class="inline" data-swarm="yes" data-confirm="No new work will start, and running tasks halt at their next checkpoint. Nothing runs until you resume." data-confirm-title="Stop everything?" data-confirm-ok="Emergency stop" data-confirm-danger="yes">
+  <button class="btn danger solid" type="submit" aria-label="Emergency stop"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#stop"></use></svg><span class="long">Emergency stop</span><span class="short">Stop</span></button>
+</form>
+      </div>
+    </header>
+    <main class="content" id="main">
+<div class="page-head"><div class="page-head-main">
+  <a class="crumb" href="/lirez-genesis/experiments/"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#back"></use></svg>Experiments</a>
+  <h1>Ledgerleaf · experiment #2</h1>
+  <div class="title-badges"><span class="badge good" title="">completed</span><span class="badge warn" title="">review</span><span class="badge plain mono">exp_239e5776f4b6</span></div>
+  </div></div>
+<div class="card">
+<div class="progress">
+  <ol class="steps" aria-hidden="true">
+    <li class="step done" title="1 · Research"></li><li class="step done" title="2 · Form hypothesis"></li><li class="step done" title="3 · Assess feasibility"></li><li class="step done" title="4 · Design experiment"></li><li class="step done" title="4b · Supervisor review"></li><li class="step done" title="5–6 · Permissions &amp; approval"></li><li class="step done" title="7 · Execute permitted work"></li><li class="step done" title="8 · Record outcomes"></li><li class="step done" title="9 · Evaluate"></li><li class="step done" title="10 · Learn &amp; evolve"></li><li class="step now" title="11 · Next step scheduled"></li>
+  </ol>
+  <p class="steps-caption"><b>11 · Next step scheduled</b><span>Stage 11 of 11</span></p>
+  <details class="steps-all"><summary>All stages</summary><div class="details-body"><ol class="step-list">
+    <li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>1 · Research</li><li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>2 · Form hypothesis</li><li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>3 · Assess feasibility</li><li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>4 · Design experiment</li><li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>4b · Supervisor review</li><li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>5–6 · Permissions &amp; approval</li><li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>7 · Execute permitted work</li><li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>8 · Record outcomes</li><li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>9 · Evaluate</li><li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>10 · Learn &amp; evolve</li><li class="now"><span class="tick-box"></span>11 · Next step scheduled</li>
+  </ol></div></details>
+</div>
+</div>
+<div class="grid g2">
+  <div class="card">
+    <div class="card-head"><h2>Design</h2></div>
+    <dl class="kv">
+      <dt>Hypothesis</dt><dd>Independent tutors will buy a ready-made template pack for tracking students, sessions, payments and progress notes, because they patch together scattered tools and lose track of unpaid sessions.</dd>
+      <dt>Target customer</dt><dd>Independent private tutors with 1-30 students who manage their own scheduling and invoicing</dd>
+      <dt>Proposed offer</dt><dd>A downloadable template pack (session log, payment tracker, progress notes, simple invoice) with a setup guide.</dd>
+      <dt>Why they might pay</dt><dd>Fewer missed payments and less admin time for a one-time low price.</dd>
+      <dt>Minimum deliverable</dt><dd>A finished, tested template pack with a one-page setup guide.</dd>
+      <dt>Test</dt><dd>Build the template pack. With your approval, create a seller account on a marketplace with no listing fee, publish the listing, and share one helpful post where allowed.</dd>
+      <dt>Success metric</dt><dd>Verified sales at or above the survival threshold within the window (digital products sell or don&#39;t quickly).</dd>
+      <dt>Evidence to collect</dt><dd><ul class="small"><li>Listing views</li><li>Sales with marketplace order references</li><li>Fees per sale</li><li>Refunds</li></ul></dd>
+      <dt>Stop conditions</dt><dd><ul class="small"><li>No sales after a full window with fewer than 50 views</li><li>Marketplace requires a paid plan</li></ul></dd>
+      <dt>Income scenario</dt><dd>
+<div class="scenario">
+  <div class="scenario-head"><b>What it would take</b> <span class="badge warn">Scenario, not a forecast</span></div>
+    <p class="small">This test sells at $12; the plan doesn&#39;t set a number of contacts. 1 sale = $12, 2 sales = $24. Clearing the $10 survival target takes 1 sale. Reaching $500 a month takes 42 sales. The plan doesn&#39;t state any time per sale. About 6 hours of one-time setup first.</p>
+    <p class="small muted">Simple arithmetic from this offer&#39;s test price and time estimate. It does not predict how many people will buy. Before fees, refunds and taxes, and excludes time spent finding customers.</p>
+</div>
+</dd>
+      <dt>Evaluation window</dt><dd>2026-11-22 11:00 UTC → 2026-11-29 11:00 UTC<div class="cell-sub">7 days: policy window of 7 days</div></dd>
+    </dl>
+  </div>
+  <div class="col">
+    <div class="card">
+      <div class="card-head"><h2>Planned actions and approvals</h2></div>
+      <div class="table-wrap"><table>
+        <tr><th>Action</th><th>Target</th><th>Permission</th></tr>
+        <tr><td class="wrap">Draft the offer description and pricing page text<div class="cell-sub">draft offer</div></td><td class="small wrap">Internal</td>
+          <td><span class="badge good" title="">allowed</span></td></tr>
+        <tr><td class="wrap">Build an internal sample deliverable to show prospects<div class="cell-sub">create sample deliverable</div></td><td class="small wrap">Internal</td>
+          <td><span class="badge good" title="">allowed</span></td></tr>
+        <tr><td class="wrap">You create a seller account on a digital-goods marketplace<div class="cell-sub">create external account</div></td><td class="small wrap">A digital-goods marketplace with no listing fee (you choose; check its fees and terms first)</td>
+          <td><span class="badge warn" title="Waiting for you to approve activation.">approval required</span></td></tr>
+        <tr><td class="wrap">You publish the product listing and one helpful post in a tutor community<div class="cell-sub">publish content</div></td><td class="small wrap">The marketplace listing page and one tutor community whose rules permit it</td>
+          <td><span class="badge warn" title="Waiting for you to approve activation.">approval required</span></td></tr>
+      </table></div>
+      <hr><h3>Approval requests</h3>
+        <div class="card-actions"><p class="small"><span class="badge muted" title="">used</span> You create a seller account on a digital-goods marketplace <span class="muted">· 36d ago · “One more try, with a better post.”</span></p><p class="small"><span class="badge muted" title="">used</span> You publish the product listing and one helpful post in a tutor community <span class="muted">· 36d ago · “One more try, with a better post.”</span></p></div>
+      <hr><h3>Execution</h3>
+        <div class="card-actions"><span class="badge good" title="">completed</span> <span class="small">draft offer</span>
+          </div><div class="card-actions"><span class="badge good" title="">completed</span> <span class="small">create sample deliverable</span>
+          </div><div class="card-actions"><span class="badge good" title="">performed</span> <span class="small">create external account</span>
+          </div><div class="card-actions"><span class="badge good" title="">performed</span> <span class="small">publish content</span>
+          </div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h2>Outcome</h2></div>
+      <p>Missed the threshold: $0.00 net provider-verified + user-confirmed revenue &lt; $10.00 over a 7-day window (policy window of 7 days). Consecutive misses: 2. Policy step: review.</p>
+      <p class="small"><b>Recommended next action:</b> Paused for your review: decide whether to resume, revise or retire.</p>
+      <details><summary>Evaluation <span class="badge warn" title="">review</span> <span class="tag">policy v1</span></summary><div class="details-body"><p class="small">Missed the threshold: $0.00 net provider-verified + user-confirmed revenue &lt; $10.00 over a 7-day window (policy window of 7 days). Consecutive misses: 2. Policy step: review.</p><pre>{
+  &#34;corrections_micros&#34;: 0,
+  &#34;counted_classifications&#34;: [
+    &#34;provider_verified&#34;,
+    &#34;user_confirmed&#34;
+  ],
+  &#34;currency&#34;: &#34;USD&#34;,
+  &#34;evidence_quality_basis&#34;: &#34;2 sources (mostly unrated/low reliability), 1 evidence items&#34;,
+  &#34;executed&#34;: true,
+  &#34;fees_micros&#34;: 0,
+  &#34;gross_micros&#34;: 0,
+  &#34;known_costs_micros&#34;: 0,
+  &#34;leading_indicators&#34;: {},
+  &#34;net_micros&#34;: 0,
+  &#34;not_counted&#34;: {},
+  &#34;refunds_micros&#34;: 0,
+  &#34;sales_count&#34;: 0,
+  &#34;threshold_micros&#34;: 10000000,
+  &#34;unverified_claims_micros&#34;: 0,
+  &#34;window_basis&#34;: &#34;policy window of 7 days&#34;,
+  &#34;window_days&#34;: 7
+}</pre></div></details><details><summary>Supervisor diagnosis <span class="badge muted" title="">advice</span> </summary><div class="details-body"><p class="small">A second post brought more views but no sales. Readers took the free layout and left.</p><pre>{
+  &#34;change&#34;: null,
+  &#34;change_rejected&#34;: null,
+  &#34;child&#34;: null,
+  &#34;likely_causes&#34;: [
+    &#34;The free part already solves the problem&#34;
+  ],
+  &#34;recommend_retire&#34;: true
+}</pre></div></details>
+      <p class="small"><span class="tag">lesson · system</span> Iteration 2: Missed the threshold: $0.00 net provider-verified + user-confirmed revenue &lt; $10.00 over a 7-day window (policy window of 7 days). Consecutive misses: 2. Policy step: review.</p><p class="small"><span class="tag">lesson · model</span> (Supervisor diagnosis, unverified) A second post brought more views but no sales. Readers took the free layout and left.</p><p class="small"><span class="tag">lesson · model</span> (Supervisor) Don&#39;t give away the part people would pay for</p>
+    </div>
+  </div>
+</div>
+<div class="card">
+  <div class="card-head"><h2>Feasibility</h2><span class="sub">verdict: proceed low confidence · evidence low</span></div>
+  <p class="small sub">2 sources (mostly unrated/low reliability), 0 evidence items. Zero-spend: yes. Scores are only shown when you enter them; nothing is estimated for you. Low evidence means the experiment itself is how evidence gets gathered.</p>
+  <details><summary>Your structured assessment (1 = poor, 5 = strong)</summary><div class="details-body">
+    <form method="post" action="/experiments/exp_239e5776f4b6/scores">
+      <div class="form-grid">
+        <div><label>Evidence of demand</label><select name="score_demand_evidence"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Severity of the customer problem</label><select name="score_problem_severity"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Identifiable target customers</label><select name="score_identifiable_customers"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Feasibility of delivery</label><select name="score_delivery_feasibility"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Time to first possible sale</label><select name="score_time_to_first_sale"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Expected selling price</label><select name="score_price_potential"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Fulfilment cost and complexity (5 = cheap/simple)</label><select name="score_fulfilment_cost"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Competition (5 = little effective competition)</label><select name="score_competition"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Ease of reaching customers</label><select name="score_acquisition_ease"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Repeat-purchase potential</label><select name="score_repeat_potential"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Ability to differentiate</label><select name="score_differentiation"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Legal, privacy and platform constraints (5 = few)</label><select name="score_constraints"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Reliability of the evidence</label><select name="score_evidence_reliability"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Can be tested without spending money</label><select name="score_zero_cost_testability"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+      </div><button class="btn primary" type="submit"><span>Save assessment</span></button></form>
+  </div></details>
+</div>
+<div class="card">
+  <div class="card-head"><h2>Drafted materials</h2><span class="sub">AI drafts are suggestions for you to review. They are never sent automatically.</span></div>
+    <details open><summary>Drafts <span class="tag">ollama:qwen3:4b</span></summary><div class="details-body">
+      <h3>Offer text</h3><div class="copyable"><pre>Four simple sheets for private tutors: sessions, payments, progress notes and invoices. See who hasn&#39;t paid in one glance. $12.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Outreach draft</h3><div class="copyable"><pre>Title: The three-column sheet that shows me who hasn&#39;t paid
+Here is the exact layout I use, free to copy. If you&#39;d like the finished pack with invoices and progress notes, it&#39;s in my listing for $12.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Pricing rationale</h3><div class="copyable"><pre>Mid-range for similar packs.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Sample deliverable outline</h3><div class="copyable"><pre>Session log
+Payment tracker with overdue highlights
+Progress notes
+Invoice
+One-page setup guide</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Unresolved questions</h3><ul class="small"><li>Is one post enough to be seen?</li></ul>
+    </div></details>
+    <details ><summary>Hypothesis notes <span class="tag">ollama:qwen3:4b</span></summary><div class="details-body">
+      <h3>Assumptions to test</h3><ul class="small"><li>Tutors click through from a community post</li><li>A new listing can sell without reviews</li></ul><h3>Cheapest test</h3><div class="copyable"><pre>One listing and one post.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Disconfirming signals</h3><ul class="small"><li>Fewer than 50 views in a week</li></ul><h3>Refined hypothesis</h3><div class="copyable"><pre>A tidy $12 pack that solves unpaid sessions will sell at least once within a week of one helpful post.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div>
+    </div></details>
+    <details ><summary>Research brief <span class="tag">claude-subscription:plan default</span></summary><div class="details-body">
+      <h3>Open questions</h3><ul class="small"><li>Can one helpful post bring enough visitors?</li></ul><h3>Risks</h3><ul class="small"><li>Free alternatives</li><li>New listings get little traffic</li></ul><h3>Summary</h3><div class="copyable"><pre>Template packs for tutors are common and cheap, and many are free. Buyers find them by searching inside a marketplace, so a new listing with no reviews may simply not be seen.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Verdict</h3><div class="copyable"><pre>weak</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Willingness to pay signals</h3><ul class="small"><li>Top listings show a steady number of reviews</li></ul>
+    </div></details>
+    <details ><summary>Supervisor review <span class="tag">claude-subscription:plan default</span></summary><div class="details-body">
+      <h3>Advice to owner</h3><div class="copyable"><pre>Count views as well as sales. Few views means nobody saw it, not that nobody wants it.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Compliance notes</h3><div class="copyable"><pre>Check the community&#39;s rules on linking to your own products.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Confidence</h3><div class="copyable"><pre>low</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Reasoning</h3><div class="copyable"><pre>Cheap and quick to test, but the research points to a crowded shelf. Run it once or twice and be ready to stop.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Risks</h3><ul class="small"><li>Low visibility</li><li>Free alternatives</li></ul><h3>Verdict</h3><div class="copyable"><pre>proceed</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div>
+    </div></details>
+    <details ><summary>Web research <span class="tag">claude-subscription:plan default</span></summary><div class="details-body">
+      <h3>Competitors</h3><ul class="small"><li>LessonLedger Pack (made up) · Template pack · $9 · https://example.com/lessonledger</li></ul><h3>Open questions</h3><ul class="small"><li>Can one helpful post bring enough visitors?</li></ul><h3>Risks</h3><ul class="small"><li>Free alternatives</li><li>New listings get little traffic</li></ul><h3>Sources saved</h3><p class="small">2</p><h3>Summary</h3><div class="copyable"><pre>Template packs for tutors are common and cheap, and many are free. Buyers find them by searching inside a marketplace, so a new listing with no reviews may simply not be seen.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Verdict</h3><div class="copyable"><pre>weak</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Willingness to pay signals</h3><ul class="small"><li>Top listings show a steady number of reviews</li></ul>
+    </div></details>
+</div>
+<div class="grid g2">
+  <div class="card"><div class="card-head"><h2>Evidence collected</h2></div>
+    <div class="empty"><span class="empty-icon"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#search"></use></svg></span><b>No evidence yet</b><span>Add it on the agent page.</span></div></div>
+  <div class="card"><div class="card-head"><h2>Revenue and cost</h2></div>
+    <p class="muted small">No revenue attributed to this experiment.</p>
+    <p class="muted small">No recorded costs.</p></div>
+</div>
+    </main>
+  </div>
+</div>
+<div class="toasts" aria-live="polite">
+</div>
+<dialog class="sheet" id="confirm-sheet" aria-labelledby="sheet-title" aria-describedby="sheet-text">
+  <div class="sheet-icon"><span data-icon="ask"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#info"></use></svg></span><span data-icon="warn" hidden><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#warning"></use></svg></span></div>
+  <h2 id="sheet-title">Are you sure?</h2>
+  <p id="sheet-text"></p>
+  <div class="sheet-actions">
+    <button type="button" class="btn" data-sheet="cancel"><span>Keep as is</span></button>
+    <button type="button" class="btn primary" data-sheet="ok"><span>Continue</span></button>
+  </div>
+</dialog>
+<script src="/lirez-genesis/demo/demo.js?v=cadfd056"></script>
+<div id="page-end"></div>
+</body>
+</html>

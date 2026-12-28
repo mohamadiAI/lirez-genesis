@@ -1,0 +1,113 @@
+<div class="page-head"><div class="page-head-main"><h1>Task queue</h1>
+  <p>Up to <b>2</b> tasks run at once (now: 0). Limits: 100 open tasks in total,
+    5 per agent, 2 retries, chains of at most 40 steps. Tasks survive restarts.</p></div></div>
+<div class="grid g6">
+<div class="tile" data-tile="Running">
+  <div class="k"><span class="k-icon "><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#play"></use></svg></span><span>Running</span></div>
+  <div class="v">0</div>
+</div>
+<div class="tile" data-tile="Ready">
+  <div class="k"><span class="k-icon "><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span><span>Ready</span></div>
+  <div class="v">0</div>
+</div>
+<div class="tile" data-tile="Pending">
+  <div class="k"><span class="k-icon "><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#clock"></use></svg></span><span>Pending</span></div>
+  <div class="v">0</div>
+</div>
+<div class="tile" data-tile="Waiting approval">
+  <div class="k"><span class="k-icon orange"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#seal"></use></svg></span><span>Waiting approval</span></div>
+  <div class="v">1</div>
+</div>
+<div class="tile" data-tile="Waiting model">
+  <div class="k"><span class="k-icon "><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#cpu"></use></svg></span><span>Waiting model</span></div>
+  <div class="v">0</div>
+</div>
+<div class="tile" data-tile="Waiting input">
+  <div class="k"><span class="k-icon "><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#person"></use></svg></span><span>Waiting input</span></div>
+  <div class="v">0</div>
+</div>
+</div>
+<div class="card">
+  <div class="card-head"><h2>Open tasks</h2></div>
+  <div data-empty="open" hidden><div class="empty"><span class="empty-icon"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#list"></use></svg></span><b>Queue is empty</b><span>When the swarm runs, Genesis Core queues each agent’s next workflow step here.</span></div></div>
+  <div class="table-wrap"><table>
+    <tr><th>Task</th><th>Agent</th><th>Status</th><th class="num">Priority</th><th class="num">Retries</th><th>Why scheduled / waiting</th><th>Updated</th><th></th></tr>
+    <tr data-l="open" data-u="tsk_a69a07b6e303"><td class="nowrap">permission check<div class="cell-sub mono">tsk_a69a07b6e303</div></td><td><a href="/lirez-genesis/agents/agt_de1cdaf5fd22/">Gearwright</a></td>
+      <td><span class="badge warn" title="Waiting for you to approve a proposed external action.">waiting approval</span></td><td class="num">50</td><td class="num">0/2</td>
+      <td class="small wrap">Waiting for your decision on 1 approval request(s).
+        </td>
+      <td class="small nowrap">2d ago</td>
+      <td>
+<form method="post" action="/tasks/tsk_a69a07b6e303/cancel" class="inline" data-confirm="Its agent will be paused so the step is not planned again until you resume it." data-confirm-title="Cancel this task?" data-confirm-ok="Cancel task">
+  <button class="btn sm" type="submit"><span>Cancel</span></button>
+</form>
+</td></tr>
+  </table></div>
+</div>
+<div class="card">
+  <div class="card-head"><h2>Recently finished</h2></div>
+  <div class="table-wrap"><table>
+    <tr><th>Task</th><th>Agent</th><th>Status</th><th>Completed because</th><th>Finished</th></tr>
+    <tr data-l="done" data-u="tsk_2c8740116b92"><td class="nowrap">permission check</td><td><a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">all actions permitted</td><td class="small nowrap">just now</td></tr><tr data-l="done" data-u="tsk_bffa2c0d57ae"><td class="nowrap">execute</td><td><a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">actions handed off</td><td class="small nowrap">just now</td></tr><tr data-l="done" data-u="tsk_28af919e57d5"><td class="nowrap">system review</td><td><span class="muted">—</span></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">system review: 1 proposal(s), 1 strategy idea(s)</td><td class="small nowrap">6h ago</td></tr><tr data-l="done" data-u="tsk_9d604d0ed96b"><td class="nowrap">supervisor review</td><td><a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">supervisor review: proceed</td><td class="small nowrap">18h ago</td></tr><tr data-l="done" data-u="tsk_17653dd0668f"><td class="nowrap">design experiment</td><td><a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">experiment materials drafted</td><td class="small nowrap">18h ago</td></tr><tr data-l="done" data-u="tsk_8782118a3119"><td class="nowrap">learn</td><td><a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">lessons recorded</td><td class="small nowrap">18h ago</td></tr><tr data-l="done" data-u="tsk_0fbe2a761999"><td class="nowrap">evaluate</td><td><a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">evaluation: met_threshold</td><td class="small nowrap">18h ago</td></tr><tr data-l="done" data-u="tsk_26a11fee2615"><td class="nowrap">permission check</td><td><a href="/lirez-genesis/agents/agt_579868f4fb9d/">Lookout</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">all actions permitted</td><td class="small nowrap">1d ago</td></tr><tr data-l="done" data-u="tsk_76ed0e38947e"><td class="nowrap">execute</td><td><a href="/lirez-genesis/agents/agt_579868f4fb9d/">Lookout</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">actions handed off</td><td class="small nowrap">1d ago</td></tr><tr data-l="done" data-u="tsk_4eb9e685eada"><td class="nowrap">supervisor review</td><td><a href="/lirez-genesis/agents/agt_579868f4fb9d/">Lookout</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">supervisor review: revise</td><td class="small nowrap">2d ago</td></tr><tr data-l="done" data-u="tsk_c72d901c61ed"><td class="nowrap">supervisor review</td><td><a href="/lirez-genesis/agents/agt_de1cdaf5fd22/">Gearwright</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">supervisor review: proceed</td><td class="small nowrap">2d ago</td></tr><tr data-l="done" data-u="tsk_a0f51a9071b2"><td class="nowrap">design experiment</td><td><a href="/lirez-genesis/agents/agt_579868f4fb9d/">Lookout</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">experiment materials drafted</td><td class="small nowrap">2d ago</td></tr><tr data-l="done" data-u="tsk_e6720eebb7fe"><td class="nowrap">design experiment</td><td><a href="/lirez-genesis/agents/agt_de1cdaf5fd22/">Gearwright</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">experiment materials drafted</td><td class="small nowrap">2d ago</td></tr><tr data-l="done" data-u="tsk_43116fd5da6c"><td class="nowrap">learn</td><td><a href="/lirez-genesis/agents/agt_579868f4fb9d/">Lookout</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">lessons recorded</td><td class="small nowrap">2d ago</td></tr><tr data-l="done" data-u="tsk_d51fb40e5a68"><td class="nowrap">learn</td><td><a href="/lirez-genesis/agents/agt_de1cdaf5fd22/">Gearwright</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">lessons recorded</td><td class="small nowrap">2d ago</td></tr><tr data-l="done" data-u="tsk_69bd8d2db5f4"><td class="nowrap">evaluate</td><td><a href="/lirez-genesis/agents/agt_de1cdaf5fd22/">Gearwright</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">evaluation: met_threshold</td><td class="small nowrap">2d ago</td></tr><tr data-l="done" data-u="tsk_2f86ba9572f3"><td class="nowrap">evaluate</td><td><a href="/lirez-genesis/agents/agt_579868f4fb9d/">Lookout</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">evaluation: met_threshold</td><td class="small nowrap">2d ago</td></tr><tr data-l="done" data-u="tsk_83e98d582ecf"><td class="nowrap">permission check</td><td><a href="/lirez-genesis/agents/agt_bdebaad4fa4b/">Prospector</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">all actions permitted</td><td class="small nowrap">4d ago</td></tr><tr data-l="done" data-u="tsk_850b1eecf823"><td class="nowrap">execute</td><td><a href="/lirez-genesis/agents/agt_bdebaad4fa4b/">Prospector</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">actions handed off</td><td class="small nowrap">4d ago</td></tr><tr data-l="done" data-u="tsk_4fa2887b00f3"><td class="nowrap">supervisor review</td><td><a href="/lirez-genesis/agents/agt_bdebaad4fa4b/">Prospector</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">supervisor review: proceed</td><td class="small nowrap">5d ago</td></tr><tr data-l="done" data-u="tsk_5decd3a050ec"><td class="nowrap">design experiment</td><td><a href="/lirez-genesis/agents/agt_bdebaad4fa4b/">Prospector</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">experiment materials drafted</td><td class="small nowrap">5d ago</td></tr><tr data-l="done" data-u="tsk_371ac497bbc0"><td class="nowrap">learn</td><td><a href="/lirez-genesis/agents/agt_bdebaad4fa4b/">Prospector</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">lessons recorded</td><td class="small nowrap">5d ago</td></tr><tr data-l="done" data-u="tsk_6085791c66da"><td class="nowrap">failure diagnosis</td><td><span class="muted">—</span></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">supervisor diagnosis recorded</td><td class="small nowrap">5d ago</td></tr><tr data-l="done" data-u="tsk_485b01b9d391"><td class="nowrap">evaluate</td><td><a href="/lirez-genesis/agents/agt_bdebaad4fa4b/">Prospector</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">evaluation: warning</td><td class="small nowrap">5d ago</td></tr><tr data-l="done" data-u="tsk_7a30f48310f8"><td class="nowrap">system review</td><td><span class="muted">—</span></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">system review: 0 proposal(s), 0 strategy idea(s)</td><td class="small nowrap">7d ago</td></tr><tr data-l="done" data-u="tsk_c11db4f073ac"><td class="nowrap">permission check</td><td><a href="/lirez-genesis/agents/agt_a786b639970e/">Quill-2a</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">all actions permitted</td><td class="small nowrap">13d ago</td></tr><tr data-l="done" data-u="tsk_686128be30d7"><td class="nowrap">execute</td><td><a href="/lirez-genesis/agents/agt_a786b639970e/">Quill-2a</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">actions handed off</td><td class="small nowrap">13d ago</td></tr><tr data-l="done" data-u="tsk_7d0f265c4e28"><td class="nowrap">supervisor review</td><td><a href="/lirez-genesis/agents/agt_a786b639970e/">Quill-2a</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">supervisor review: proceed</td><td class="small nowrap">14d ago</td></tr><tr data-l="done" data-u="tsk_227f18ff264b"><td class="nowrap">design experiment</td><td><a href="/lirez-genesis/agents/agt_a786b639970e/">Quill-2a</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">experiment materials drafted</td><td class="small nowrap">14d ago</td></tr><tr data-l="done" data-u="tsk_33d8be2793c7"><td class="nowrap">hypothesis</td><td><a href="/lirez-genesis/agents/agt_a786b639970e/">Quill-2a</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">hypothesis refined</td><td class="small nowrap">14d ago</td></tr><tr data-l="done" data-u="tsk_497576e7e3b0"><td class="nowrap">feasibility</td><td><a href="/lirez-genesis/agents/agt_a786b639970e/">Quill-2a</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">feasibility: proceed_low_confidence</td><td class="small nowrap">14d ago</td></tr><tr data-l="done" data-u="tsk_973623021d5d"><td class="nowrap">research</td><td><a href="/lirez-genesis/agents/agt_a786b639970e/">Quill-2a</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">supervisor web research saved 2 source(s)</td><td class="small nowrap">14d ago</td></tr><tr data-l="done" data-u="tsk_763d0d0a75f4"><td class="nowrap">permission check</td><td><a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">all actions permitted</td><td class="small nowrap">14d ago</td></tr><tr data-l="done" data-u="tsk_0e6a627ce3ce"><td class="nowrap">execute</td><td><a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">actions handed off</td><td class="small nowrap">14d ago</td></tr><tr data-l="done" data-u="tsk_053f281cb50d"><td class="nowrap">system review</td><td><span class="muted">—</span></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">system review: 1 proposal(s), 0 strategy idea(s)</td><td class="small nowrap">14d ago</td></tr><tr data-l="done" data-u="tsk_177fa4e7dc20"><td class="nowrap">supervisor review</td><td><a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">supervisor review: proceed</td><td class="small nowrap">15d ago</td></tr><tr data-l="done" data-u="tsk_ea9f12004a0c"><td class="nowrap">design experiment</td><td><a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">experiment materials drafted</td><td class="small nowrap">15d ago</td></tr><tr data-l="done" data-u="tsk_380563bac140"><td class="nowrap">learn</td><td><a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">lessons recorded</td><td class="small nowrap">15d ago</td></tr><tr data-l="done" data-u="tsk_76039049db9e"><td class="nowrap">evaluate</td><td><a href="/lirez-genesis/agents/agt_568abba5767a/">Quill</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">evaluation: promote</td><td class="small nowrap">15d ago</td></tr><tr data-l="done" data-u="tsk_b5b097385c38"><td class="nowrap">failure diagnosis</td><td><span class="muted">—</span></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">supervisor diagnosis recorded</td><td class="small nowrap">19d ago</td></tr><tr data-l="done" data-u="tsk_7c9eda856340"><td class="nowrap">evaluate</td><td><a href="/lirez-genesis/agents/agt_e0a41ffae82e/">Ledgerleaf</a></td><td><span class="badge muted" title="">cancelled</span></td>
+      <td class="small wrap">agent retired: Missed the threshold: $0.00 net provider-verified + user-confirmed revenue &lt; $10.00 over a 7-day window (policy window of 7 days). Consecutive misses: 3. Policy step: retire.</td><td class="small nowrap">19d ago</td></tr><tr data-l="done" data-u="tsk_2f8bc287bdd0"><td class="nowrap">system review</td><td><span class="muted">—</span></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">system review: 0 proposal(s), 0 strategy idea(s)</td><td class="small nowrap">22d ago</td></tr><tr data-l="done" data-u="tsk_0881de02a61a"><td class="nowrap">permission check</td><td><a href="/lirez-genesis/agents/agt_579868f4fb9d/">Lookout</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">all actions permitted</td><td class="small nowrap">22d ago</td></tr><tr data-l="done" data-u="tsk_5bf9f3681a87"><td class="nowrap">execute</td><td><a href="/lirez-genesis/agents/agt_579868f4fb9d/">Lookout</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">actions handed off</td><td class="small nowrap">22d ago</td></tr><tr data-l="done" data-u="tsk_3e61348eaa27"><td class="nowrap">supervisor review</td><td><a href="/lirez-genesis/agents/agt_579868f4fb9d/">Lookout</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">supervisor review: revise<div class="cell-sub">model error: Claude did not answer within 240 seconds. The step will be tried again.</div></td><td class="small nowrap">23d ago</td></tr><tr data-l="done" data-u="tsk_8259f63eac77"><td class="nowrap">design experiment</td><td><a href="/lirez-genesis/agents/agt_579868f4fb9d/">Lookout</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">experiment materials drafted</td><td class="small nowrap">23d ago</td></tr><tr data-l="done" data-u="tsk_c5120544f69a"><td class="nowrap">learn</td><td><a href="/lirez-genesis/agents/agt_579868f4fb9d/">Lookout</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">lessons recorded</td><td class="small nowrap">23d ago</td></tr><tr data-l="done" data-u="tsk_b45b7f3addb9"><td class="nowrap">failure diagnosis</td><td><span class="muted">—</span></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">supervisor diagnosis recorded</td><td class="small nowrap">23d ago</td></tr><tr data-l="done" data-u="tsk_3b71f32a6dc7"><td class="nowrap">evaluate</td><td><a href="/lirez-genesis/agents/agt_579868f4fb9d/">Lookout</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">evaluation: warning</td><td class="small nowrap">23d ago</td></tr><tr data-l="done" data-u="tsk_15e4f2826ebb"><td class="nowrap">permission check</td><td><a href="/lirez-genesis/agents/agt_de1cdaf5fd22/">Gearwright</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">all actions permitted</td><td class="small nowrap">25d ago</td></tr><tr data-l="done" data-u="tsk_38da15600b15"><td class="nowrap">execute</td><td><a href="/lirez-genesis/agents/agt_de1cdaf5fd22/">Gearwright</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">actions handed off</td><td class="small nowrap">25d ago</td></tr><tr data-l="done" data-u="tsk_35b49fdcea0a"><td class="nowrap">supervisor review</td><td><a href="/lirez-genesis/agents/agt_de1cdaf5fd22/">Gearwright</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">supervisor review: proceed</td><td class="small nowrap">26d ago</td></tr><tr data-l="done" data-u="tsk_cc1ee5ac1e58"><td class="nowrap">design experiment</td><td><a href="/lirez-genesis/agents/agt_de1cdaf5fd22/">Gearwright</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">experiment materials drafted</td><td class="small nowrap">26d ago</td></tr><tr data-l="done" data-u="tsk_9204ac28a88b"><td class="nowrap">learn</td><td><a href="/lirez-genesis/agents/agt_de1cdaf5fd22/">Gearwright</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">lessons recorded</td><td class="small nowrap">26d ago</td></tr><tr data-l="done" data-u="tsk_8dbe58a5814a"><td class="nowrap">failure diagnosis</td><td><span class="muted">—</span></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">supervisor diagnosis recorded</td><td class="small nowrap">26d ago</td></tr><tr data-l="done" data-u="tsk_47e0ef3bc7ae"><td class="nowrap">evaluate</td><td><a href="/lirez-genesis/agents/agt_de1cdaf5fd22/">Gearwright</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">evaluation: warning</td><td class="small nowrap">26d ago</td></tr><tr data-l="done" data-u="tsk_61bfba8765af"><td class="nowrap">permission check</td><td><a href="/lirez-genesis/agents/agt_e0a41ffae82e/">Ledgerleaf</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">all actions permitted</td><td class="small nowrap">26d ago</td></tr><tr data-l="done" data-u="tsk_868c1964b857"><td class="nowrap">execute</td><td><a href="/lirez-genesis/agents/agt_e0a41ffae82e/">Ledgerleaf</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">actions handed off</td><td class="small nowrap">26d ago</td></tr><tr data-l="done" data-u="tsk_830754daa016"><td class="nowrap">supervisor review</td><td><a href="/lirez-genesis/agents/agt_e0a41ffae82e/">Ledgerleaf</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">supervisor review: proceed</td><td class="small nowrap">27d ago</td></tr><tr data-l="done" data-u="tsk_dcfe55240169"><td class="nowrap">design experiment</td><td><a href="/lirez-genesis/agents/agt_e0a41ffae82e/">Ledgerleaf</a></td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">experiment materials drafted</td><td class="small nowrap">27d ago</td></tr>
+  </table></div>
+</div>

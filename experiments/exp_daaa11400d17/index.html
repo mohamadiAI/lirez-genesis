@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<title>Experiment #4 · Gearwright · LIREZ GENESIS (demo)</title>
+<meta name="description" content="Demo of LIREZ GENESIS, a control room for AI agents that test small business ideas. Every agent result, customer and dollar in this demo is made up.">
+<meta property="og:title" content="Experiment #4 · Gearwright · LIREZ GENESIS (demo)">
+<meta property="og:description" content="Demo of LIREZ GENESIS, a control room for AI agents that test small business ideas. Every agent result, customer and dollar in this demo is made up.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mohamadiai.github.io/lirez-genesis/experiments/exp_daaa11400d17/">
+<link rel="canonical" href="https://mohamadiai.github.io/lirez-genesis/experiments/exp_daaa11400d17/">
+<link rel="stylesheet" href="/lirez-genesis/demo/demo.css?v=cadfd056">
+
+<link rel="icon" href="/lirez-genesis/static/favicon.svg?v=1793534226" type="image/svg+xml">
+<link rel="stylesheet" href="/lirez-genesis/static/style.css?v=1793534226">
+<link rel="expect" href="#page-end" blocking="render">
+<script src="/lirez-genesis/static/boot.js?v=1793534226"></script>
+<script src="/lirez-genesis/static/app.js?v=1793534226" defer></script>
+</head>
+<body data-page="experiments/exp_daaa11400d17" class="swarm-running">
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="/lirez-genesis/" aria-label="LIREZ GENESIS, Mission Control">
+      <img class="brand-mark" src="/lirez-genesis/static/favicon.svg?v=1793534226" alt="">
+      <span class="brand-text"><b>LIREZ GENESIS</b><small>Mission Control</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+<a href="/lirez-genesis/" class="nav-link " title="Overview">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#grid"></use></svg><span class="nav-label">Overview</span><span class="nav-short">Overview</span>
+</a>
+<a href="/lirez-genesis/approvals/" class="nav-link " title="Approval center">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#seal"></use></svg><span class="nav-label">Approval center</span><span class="nav-short">Approvals</span>
+  <span class="nav-count" data-live="approvals">3</span>
+</a>
+      <div class="nav-title">Business</div>
+<a href="/lirez-genesis/agents/" class="nav-link " title="The Swarm">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#swarm"></use></svg><span class="nav-label">The Swarm</span><span class="nav-short">Swarm</span>
+</a>
+<a href="/lirez-genesis/experiments/" class="nav-link on" title="Experiments" aria-current="page">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#flask"></use></svg><span class="nav-label">Experiments</span><span class="nav-short">Experiments</span>
+</a>
+<a href="/lirez-genesis/evolution/" class="nav-link " title="Evolution">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#branch"></use></svg><span class="nav-label">Evolution</span><span class="nav-short">Evolution</span>
+</a>
+<a href="/lirez-genesis/proposals/" class="nav-link " title="Supervisor proposals">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#sparkles"></use></svg><span class="nav-label">Supervisor proposals</span><span class="nav-short">Proposals</span>
+  <span class="nav-count" data-live="proposals">3</span>
+</a>
+<a href="/lirez-genesis/ledger/" class="nav-link " title="Ledger">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#banknote"></use></svg><span class="nav-label">Ledger</span><span class="nav-short">Ledger</span>
+</a>
+      <div class="nav-title">System</div>
+<a href="/lirez-genesis/tasks/" class="nav-link " title="Task queue">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#list"></use></svg><span class="nav-label">Task queue</span><span class="nav-short">Tasks</span>
+</a>
+<a href="/lirez-genesis/models/" class="nav-link " title="Models &amp; resources">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#cpu"></use></svg><span class="nav-label">Models &amp; resources</span><span class="nav-short">Models</span>
+  <span class="nav-count" data-live="models" hidden>0</span>
+</a>
+<a href="/lirez-genesis/settings/" class="nav-link " title="Policies &amp; settings">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#sliders"></use></svg><span class="nav-label">Policies &amp; settings</span><span class="nav-short">Settings</span>
+</a>
+<a href="/lirez-genesis/audit/" class="nav-link " title="Audit trail">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#shield"></use></svg><span class="nav-label">Audit trail</span><span class="nav-short">Audit</span>
+</a>
+      <div class="nav-title">Sandbox</div>
+<a href="/lirez-genesis/simulation/" class="nav-link " title="Simulation">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#cube"></use></svg><span class="nav-label">Simulation</span><span class="nav-short">Sandbox</span>
+</a>
+    </nav>
+    <a class="side-foot" href="/lirez-genesis/models/" title="AI ready">
+      <span class="dot good"></span>
+      <span><b>AI ready</b><small>Claude subscription · v0.1.0</small></span>
+    </a>
+  </aside>
+  <div class="main">
+    <div class="demo-note" role="note">
+  <p><b>This is a demo. Every result, customer and dollar here is made up.</b>
+    The real LIREZ GENESIS runs privately on its owner's computer, where AI agents research and plan real business tests.
+    It never contacts anyone or spends money by itself: a person approves and performs every outside action.</p>
+  <p class="demo-small">Try the buttons. Your changes stay in this browser.
+    <button type="button" class="demo-reset" data-demo-reset hidden>Reset the demo</button></p>
+</div>
+<header class="toolbar">
+      <div class="swarm-state running" data-swarm-state="running"><span class="pulse"></span><span><span class="long">Swarm </span>running</span></div>
+      <div class="toolbar-actions">
+<form method="post" action="/swarm/cancel-queued" class="inline" data-confirm="Every queued and waiting task will be cancelled, and the agents they belong to will be paused." data-confirm-title="Cancel queued work?" data-confirm-ok="Cancel the work">
+  <button class="btn " type="submit" aria-label="Cancel queued work"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#xcircle"></use></svg><span class="long">Cancel queued work</span><span class="short"></span></button>
+</form>
+<form method="post" action="/swarm/pause" class="inline" data-swarm="yes">
+  <button class="btn " type="submit" aria-label="Pause swarm"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#pause"></use></svg><span class="long">Pause swarm</span><span class="short">Pause</span></button>
+</form>
+<form method="post" action="/swarm/stop" class="inline" data-swarm="yes" data-confirm="No new work will start, and running tasks halt at their next checkpoint. Nothing runs until you resume." data-confirm-title="Stop everything?" data-confirm-ok="Emergency stop" data-confirm-danger="yes">
+  <button class="btn danger solid" type="submit" aria-label="Emergency stop"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#stop"></use></svg><span class="long">Emergency stop</span><span class="short">Stop</span></button>
+</form>
+      </div>
+    </header>
+    <main class="content" id="main">
+<div class="page-head"><div class="page-head-main">
+  <a class="crumb" href="/lirez-genesis/experiments/"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#back"></use></svg>Experiments</a>
+  <h1>Gearwright · experiment #4</h1>
+  <div class="title-badges"><span class="badge warn" title="Waiting for you to approve activation.">awaiting approval</span><span class="badge plain mono">exp_daaa11400d17</span></div>
+  </div></div>
+<div class="card">
+<div class="progress">
+  <ol class="steps" aria-hidden="true">
+    <li class="step done" title="1 · Research"></li><li class="step done" title="2 · Form hypothesis"></li><li class="step done" title="3 · Assess feasibility"></li><li class="step done" title="4 · Design experiment"></li><li class="step done" title="4b · Supervisor review"></li><li class="step now" title="5–6 · Permissions &amp; approval"></li><li class="step " title="7 · Execute permitted work"></li><li class="step " title="8 · Record outcomes"></li><li class="step " title="9 · Evaluate"></li><li class="step " title="10 · Learn &amp; evolve"></li><li class="step " title="11 · Next step scheduled"></li>
+  </ol>
+  <p class="steps-caption"><b>5–6 · Permissions &amp; approval</b><span>Stage 6 of 11</span></p>
+  <details class="steps-all"><summary>All stages</summary><div class="details-body"><ol class="step-list">
+    <li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>1 · Research</li><li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>2 · Form hypothesis</li><li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>3 · Assess feasibility</li><li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>4 · Design experiment</li><li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>4b · Supervisor review</li><li class="now"><span class="tick-box"></span>5–6 · Permissions &amp; approval</li><li class=""><span class="tick-box"></span>7 · Execute permitted work</li><li class=""><span class="tick-box"></span>8 · Record outcomes</li><li class=""><span class="tick-box"></span>9 · Evaluate</li><li class=""><span class="tick-box"></span>10 · Learn &amp; evolve</li><li class=""><span class="tick-box"></span>11 · Next step scheduled</li>
+  </ol></div></details>
+</div>
+</div>
+<div class="grid g2">
+  <div class="card">
+    <div class="card-head"><h2>Design</h2></div>
+    <dl class="kv">
+      <dt>Hypothesis</dt><dd>Small online sellers (1-5 people) who run orders and inventory from spreadsheets will pay a one-time fee to automate their repetitive copy-paste steps, because the manual work costs hours each week and causes stock errors.</dd>
+      <dt>Target customer</dt><dd>Owners of small online shops handling roughly 50-500 orders a month with spreadsheets</dd>
+      <dt>Proposed offer</dt><dd>A one-time setup of an automated spreadsheet workflow (formulas or built-in automation) plus a short how-to guide.</dd>
+      <dt>Why they might pay</dt><dd>Recovers several hours a week and reduces stock mistakes without a new subscription.</dd>
+      <dt>Minimum deliverable</dt><dd>A working demo spreadsheet on sample data plus a one-page before/after guide.</dd>
+      <dt>Test</dt><dd>Build a demo workflow on public sample data and a short before/after guide. With your approval, publish the guide in one seller community where this is permitted, offering setups to readers.</dd>
+      <dt>Success metric</dt><dd>At least one paid setup (verified revenue at or above the survival threshold) in the window.</dd>
+      <dt>Evidence to collect</dt><dd><ul class="small"><li>Post views and replies</li><li>Direct requests for help</li><li>Paid setups with a payment reference</li></ul></dd>
+      <dt>Stop conditions</dt><dd><ul class="small"><li>Community rules prohibit offers</li><li>No requests after the post</li><li>Customer needs require paid tools</li></ul></dd>
+      <dt>Income scenario</dt><dd>
+<div class="scenario">
+  <div class="scenario-head"><b>What it would take</b> <span class="badge warn">Scenario, not a forecast</span></div>
+    <p class="small">This test sells at $200; the plan doesn&#39;t set a number of contacts. 1 sale = $200, 2 sales = $400. Clearing the $10 survival target takes 1 sale. Reaching $500 a month takes 3 sales. About 3 hours of your time per sale, or about 9 hours for $500 a month.</p>
+    <h3>Prices from Claude's research</h3>
+    <div class="table-wrap"><table>
+      <tr><th>Price point</th><th class="num">1 sale</th><th class="num">2 sales</th><th class="num">Sales for $500/month</th></tr>
+      <tr><td>Low</td><td class="num">$140</td><td class="num">$280</td><td class="num">4</td></tr><tr><td>Mid</td><td class="num">$200</td><td class="num">$400</td><td class="num">3</td></tr><tr><td>High</td><td class="num">$350</td><td class="num">$700</td><td class="num">2</td></tr>
+    </table></div>
+    <p class="small sub">Two to five hours at the public rate for spreadsheet help.</p>
+    <p class="small muted">Found by Claude, so check before relying on it:
+      <a href="https://example.com/sheetfixers" rel="noopener noreferrer nofollow" target="_blank">https://example.com/sheetfixers</a></p>
+    <p class="small muted">Simple arithmetic from this offer&#39;s test price and time estimate. It does not predict how many people will buy. Before fees, refunds and taxes, and excludes time spent finding customers.</p>
+</div>
+</dd>
+      <dt>Evaluation window</dt><dd>Not started. Begins once the planned actions have been carried out.</dd>
+    </dl>
+  </div>
+  <div class="col">
+    <div class="card">
+      <div class="card-head"><h2>Planned actions and approvals</h2></div>
+      <div class="table-wrap"><table>
+        <tr><th>Action</th><th>Target</th><th>Permission</th></tr>
+        <tr><td class="wrap">Draft the offer description and pricing page text<div class="cell-sub">draft offer</div></td><td class="small wrap">Internal</td>
+          <td><span class="badge good" title="">allowed</span></td></tr>
+        <tr><td class="wrap">Build an internal sample deliverable to show prospects<div class="cell-sub">create sample deliverable</div></td><td class="small wrap">Internal</td>
+          <td><span class="badge good" title="">allowed</span></td></tr>
+        <tr><td class="wrap">You publish the guide (with an offer at the end) in one seller community<div class="cell-sub">publish content</div></td><td class="small wrap">One online seller community whose rules permit this kind of post (you choose and check the rules)</td>
+          <td><span class="badge warn" title="Waiting for you to approve activation.">approval required</span></td></tr>
+      </table></div>
+      <hr><h3>Approval requests</h3>
+        <div class="card-actions"><p class="small"><span class="badge muted" title="">pending</span> You publish the guide (with an offer at the end) in one seller community <span class="muted">· 2d ago</span></p></div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h2>Outcome</h2></div>
+      <div class="empty"><span class="empty-icon"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#clock"></use></svg></span><b>No outcome yet</b><span>Results appear here when the evaluation window closes.</span></div>
+    </div>
+  </div>
+</div>
+<div class="card">
+  <div class="card-head"><h2>Feasibility</h2><span class="sub">verdict: proceed · evidence medium</span></div>
+  <p class="small sub">2 reliable sources, 0 facts/observations, 0 customer responses. Zero-spend: yes. Scores are only shown when you enter them; nothing is estimated for you. Low evidence means the experiment itself is how evidence gets gathered.</p>
+  <details><summary>Your structured assessment (1 = poor, 5 = strong) · average 3.71</summary><div class="details-body">
+    <form method="post" action="/experiments/exp_daaa11400d17/scores">
+      <div class="form-grid">
+        <div><label>Evidence of demand</label><select name="score_demand_evidence"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" selected>4</option><option value="5" >5</option></select></div>
+        <div><label>Severity of the customer problem</label><select name="score_problem_severity"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" selected>3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Identifiable target customers</label><select name="score_identifiable_customers"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" selected>4</option><option value="5" >5</option></select></div>
+        <div><label>Feasibility of delivery</label><select name="score_delivery_feasibility"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" selected>4</option><option value="5" >5</option></select></div>
+        <div><label>Time to first possible sale</label><select name="score_time_to_first_sale"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" selected>4</option><option value="5" >5</option></select></div>
+        <div><label>Expected selling price</label><select name="score_price_potential"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" selected>3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Fulfilment cost and complexity (5 = cheap/simple)</label><select name="score_fulfilment_cost"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" selected>4</option><option value="5" >5</option></select></div>
+        <div><label>Competition (5 = little effective competition)</label><select name="score_competition"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" selected>4</option><option value="5" >5</option></select></div>
+        <div><label>Ease of reaching customers</label><select name="score_acquisition_ease"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" selected>4</option><option value="5" >5</option></select></div>
+        <div><label>Repeat-purchase potential</label><select name="score_repeat_potential"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" selected>3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Ability to differentiate</label><select name="score_differentiation"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" selected>4</option><option value="5" >5</option></select></div>
+        <div><label>Legal, privacy and platform constraints (5 = few)</label><select name="score_constraints"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" selected>4</option><option value="5" >5</option></select></div>
+        <div><label>Reliability of the evidence</label><select name="score_evidence_reliability"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" selected>4</option><option value="5" >5</option></select></div>
+        <div><label>Can be tested without spending money</label><select name="score_zero_cost_testability"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" selected>3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+      </div><button class="btn primary" type="submit"><span>Save assessment</span></button></form>
+  </div></details>
+</div>
+<div class="card">
+  <div class="card-head"><h2>Drafted materials</h2><span class="sub">AI drafts are suggestions for you to review. They are never sent automatically.</span></div>
+    <details open><summary>Drafts <span class="tag">ollama:qwen3:4b</span></summary><div class="details-body">
+      <h3>Offer text</h3><div class="copyable"><pre>One spreadsheet that updates your stock from your order export, set up on a copy of your own sheet. One payment of $200, a short how-to guide, and no monthly fee.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Outreach draft</h3><div class="copyable"><pre>Title: How I replaced twelve copy-paste steps with one import tab
+I kept seeing the same story here: one wrong cell, one oversold item, one refund. So I rebuilt a typical order sheet on sample data and wrote down every step. The guide below is complete, and you can copy it for free.
+If you&#39;d rather have it set up on your own sheet, I do that for a one-time $200. (Mods: I checked rule 4. Happy to remove this line.)</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Pricing rationale</h3><div class="copyable"><pre>Four months of a typical inventory app, paid once.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Sample deliverable outline</h3><div class="copyable"><pre>Before: three tabs and twelve copy-paste steps
+After: one import tab, one stock tab, one packing list
+Guide: one page with pictures</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Unresolved questions</h3><ul class="small"><li>Offer a smaller $99 version for shops under 100 orders?</li></ul>
+    </div></details>
+    <details ><summary>Hypothesis notes <span class="tag">ollama:qwen3:4b</span></summary><div class="details-body">
+      <h3>Assumptions to test</h3><ul class="small"><li>Readers recognise their own sheet in the example</li><li>They will share a copy with the customer names removed</li></ul><h3>Cheapest test</h3><div class="copyable"><pre>One guide in one community that allows it.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Disconfirming signals</h3><ul class="small"><li>Lots of views and no questions</li><li>Every request is for a free template</li></ul><h3>Refined hypothesis</h3><div class="copyable"><pre>Sellers who read a real before-and-after will ask for the same setup and pay $200 once, instead of $49 a month forever.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div>
+    </div></details>
+    <details ><summary>Research brief <span class="tag">claude-subscription:plan default</span></summary><div class="details-body">
+      <h3>Open questions</h3><ul class="small"><li>Do sellers want a finished setup or a lesson?</li></ul><h3>Risks</h3><ul class="small"><li>Community rules on self-promotion</li><li>Every sheet is different, so three hours may not be enough</li></ul><h3>Summary</h3><div class="copyable"><pre>Sellers under a few hundred orders a month often run on exported spreadsheets. Inventory apps are seen as too big and too monthly. A one-time setup is easy to understand, but trust is the obstacle: people are nervous about anyone touching their order data.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Verdict</h3><div class="copyable"><pre>promising</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Willingness to pay signals</h3><ul class="small"><li>Sellers already pay by the hour for spreadsheet help</li></ul>
+    </div></details>
+    <details ><summary>Supervisor review <span class="tag">claude-subscription:plan default</span></summary><div class="details-body">
+      <h3>Advice to owner</h3><div class="copyable"><pre>Answer every question in the thread within a day. That is where the paid work will come from.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Compliance notes</h3><div class="copyable"><pre>Read the community&#39;s rules on the day you post. They change.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Confidence</h3><div class="copyable"><pre>medium</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Reasoning</h3><div class="copyable"><pre>The guide is useful even to people who never pay, which is what the community rules ask for. The offer is one line at the end.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Risks</h3><ul class="small"><li>Moderators may still remove it</li><li>Custom requests could take longer than three hours</li></ul><h3>Verdict</h3><div class="copyable"><pre>proceed</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div>
+    </div></details>
+    <details ><summary>Web research <span class="tag">claude-subscription:plan default</span></summary><div class="details-body">
+      <h3>Competitors</h3><ul class="small"><li>StockPilot Lite (made up) · Inventory app · $49 a month · https://example.com/stockpilot</li><li>SheetFixers (made up) · Hourly spreadsheet help · $70 an hour · https://example.com/sheetfixers</li></ul><h3>Open questions</h3><ul class="small"><li>Do sellers want a finished setup or a lesson?</li></ul><h3>Risks</h3><ul class="small"><li>Community rules on self-promotion</li><li>Every sheet is different, so three hours may not be enough</li></ul><h3>Sources saved</h3><p class="small">3</p><h3>Summary</h3><div class="copyable"><pre>Sellers under a few hundred orders a month often run on exported spreadsheets. Inventory apps are seen as too big and too monthly. A one-time setup is easy to understand, but trust is the obstacle: people are nervous about anyone touching their order data.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Verdict</h3><div class="copyable"><pre>promising</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Willingness to pay signals</h3><ul class="small"><li>Sellers already pay by the hour for spreadsheet help</li></ul>
+    </div></details>
+</div>
+<div class="grid g2">
+  <div class="card"><div class="card-head"><h2>Evidence collected</h2></div>
+    <div class="empty"><span class="empty-icon"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#search"></use></svg></span><b>No evidence yet</b><span>Add it on the agent page.</span></div></div>
+  <div class="card"><div class="card-head"><h2>Revenue and cost</h2></div>
+    <p class="muted small">No revenue attributed to this experiment.</p>
+    <p class="muted small">No recorded costs.</p></div>
+</div>
+    </main>
+  </div>
+</div>
+<div class="toasts" aria-live="polite">
+</div>
+<dialog class="sheet" id="confirm-sheet" aria-labelledby="sheet-title" aria-describedby="sheet-text">
+  <div class="sheet-icon"><span data-icon="ask"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#info"></use></svg></span><span data-icon="warn" hidden><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#warning"></use></svg></span></div>
+  <h2 id="sheet-title">Are you sure?</h2>
+  <p id="sheet-text"></p>
+  <div class="sheet-actions">
+    <button type="button" class="btn" data-sheet="cancel"><span>Keep as is</span></button>
+    <button type="button" class="btn primary" data-sheet="ok"><span>Continue</span></button>
+  </div>
+</dialog>
+<script src="/lirez-genesis/demo/demo.js?v=cadfd056"></script>
+<div id="page-end"></div>
+</body>
+</html>

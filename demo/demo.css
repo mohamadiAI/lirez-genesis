@@ -1,0 +1,23 @@
+
+[hidden] { display: none !important; }
+.demo-wait main.content { visibility: hidden; }
+.demo-note {
+  margin: 14px 22px 0; padding: 13px 18px; border-radius: 18px;
+  background: rgba(255, 159, 10, .13); border: 1px solid rgba(255, 159, 10, .38);
+  color: rgba(255, 255, 255, .86); font-size: 14px; line-height: 1.5;
+}
+.demo-note p { margin: 0; max-width: none; }
+.demo-note b { color: #ffb340; }
+.demo-note .demo-small { margin-top: 4px; font-size: 13px; color: rgba(255, 255, 255, .66); }
+.demo-reset {
+  margin-left: 6px; padding: 5px 12px; border: 0; border-radius: 999px; cursor: pointer;
+  background: rgba(255, 255, 255, .14); color: #fff; font: inherit; font-weight: 600;
+}
+.demo-reset:hover { background: rgba(255, 255, 255, .22); }
+.demo-reset:focus-visible { outline: 3px solid #0a84ff; outline-offset: 2px; }
+.toast.demo-info .toast-mark { color: #ffb340; }
+@media (max-width: 720px) {
+  .demo-note { margin: 8px 8px 0; padding: 11px 14px; font-size: 13px; }
+  .demo-reset { margin: 6px 0 0; display: block; min-height: 40px; }
+}
+@media print { .demo-note .demo-small { display: none; } }

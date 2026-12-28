@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#000000">
+<title>Experiment #4 · Lookout · LIREZ GENESIS (demo)</title>
+<meta name="description" content="Demo of LIREZ GENESIS, a control room for AI agents that test small business ideas. Every agent result, customer and dollar in this demo is made up.">
+<meta property="og:title" content="Experiment #4 · Lookout · LIREZ GENESIS (demo)">
+<meta property="og:description" content="Demo of LIREZ GENESIS, a control room for AI agents that test small business ideas. Every agent result, customer and dollar in this demo is made up.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://mohamadiai.github.io/lirez-genesis/experiments/exp_415bfbef6b86/">
+<link rel="canonical" href="https://mohamadiai.github.io/lirez-genesis/experiments/exp_415bfbef6b86/">
+<link rel="stylesheet" href="/lirez-genesis/demo/demo.css?v=cadfd056">
+
+<link rel="icon" href="/lirez-genesis/static/favicon.svg?v=1793534226" type="image/svg+xml">
+<link rel="stylesheet" href="/lirez-genesis/static/style.css?v=1793534226">
+<link rel="expect" href="#page-end" blocking="render">
+<script src="/lirez-genesis/static/boot.js?v=1793534226"></script>
+<script src="/lirez-genesis/static/app.js?v=1793534226" defer></script>
+</head>
+<body data-page="experiments/exp_415bfbef6b86" class="swarm-running">
+<div class="shell">
+  <aside class="sidebar">
+    <a class="brand" href="/lirez-genesis/" aria-label="LIREZ GENESIS, Mission Control">
+      <img class="brand-mark" src="/lirez-genesis/static/favicon.svg?v=1793534226" alt="">
+      <span class="brand-text"><b>LIREZ GENESIS</b><small>Mission Control</small></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+<a href="/lirez-genesis/" class="nav-link " title="Overview">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#grid"></use></svg><span class="nav-label">Overview</span><span class="nav-short">Overview</span>
+</a>
+<a href="/lirez-genesis/approvals/" class="nav-link " title="Approval center">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#seal"></use></svg><span class="nav-label">Approval center</span><span class="nav-short">Approvals</span>
+  <span class="nav-count" data-live="approvals">3</span>
+</a>
+      <div class="nav-title">Business</div>
+<a href="/lirez-genesis/agents/" class="nav-link " title="The Swarm">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#swarm"></use></svg><span class="nav-label">The Swarm</span><span class="nav-short">Swarm</span>
+</a>
+<a href="/lirez-genesis/experiments/" class="nav-link on" title="Experiments" aria-current="page">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#flask"></use></svg><span class="nav-label">Experiments</span><span class="nav-short">Experiments</span>
+</a>
+<a href="/lirez-genesis/evolution/" class="nav-link " title="Evolution">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#branch"></use></svg><span class="nav-label">Evolution</span><span class="nav-short">Evolution</span>
+</a>
+<a href="/lirez-genesis/proposals/" class="nav-link " title="Supervisor proposals">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#sparkles"></use></svg><span class="nav-label">Supervisor proposals</span><span class="nav-short">Proposals</span>
+  <span class="nav-count" data-live="proposals">3</span>
+</a>
+<a href="/lirez-genesis/ledger/" class="nav-link " title="Ledger">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#banknote"></use></svg><span class="nav-label">Ledger</span><span class="nav-short">Ledger</span>
+</a>
+      <div class="nav-title">System</div>
+<a href="/lirez-genesis/tasks/" class="nav-link " title="Task queue">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#list"></use></svg><span class="nav-label">Task queue</span><span class="nav-short">Tasks</span>
+</a>
+<a href="/lirez-genesis/models/" class="nav-link " title="Models &amp; resources">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#cpu"></use></svg><span class="nav-label">Models &amp; resources</span><span class="nav-short">Models</span>
+  <span class="nav-count" data-live="models" hidden>0</span>
+</a>
+<a href="/lirez-genesis/settings/" class="nav-link " title="Policies &amp; settings">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#sliders"></use></svg><span class="nav-label">Policies &amp; settings</span><span class="nav-short">Settings</span>
+</a>
+<a href="/lirez-genesis/audit/" class="nav-link " title="Audit trail">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#shield"></use></svg><span class="nav-label">Audit trail</span><span class="nav-short">Audit</span>
+</a>
+      <div class="nav-title">Sandbox</div>
+<a href="/lirez-genesis/simulation/" class="nav-link " title="Simulation">
+  <span class="nav-pill"></span><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#cube"></use></svg><span class="nav-label">Simulation</span><span class="nav-short">Sandbox</span>
+</a>
+    </nav>
+    <a class="side-foot" href="/lirez-genesis/models/" title="AI ready">
+      <span class="dot good"></span>
+      <span><b>AI ready</b><small>Claude subscription · v0.1.0</small></span>
+    </a>
+  </aside>
+  <div class="main">
+    <div class="demo-note" role="note">
+  <p><b>This is a demo. Every result, customer and dollar here is made up.</b>
+    The real LIREZ GENESIS runs privately on its owner's computer, where AI agents research and plan real business tests.
+    It never contacts anyone or spends money by itself: a person approves and performs every outside action.</p>
+  <p class="demo-small">Try the buttons. Your changes stay in this browser.
+    <button type="button" class="demo-reset" data-demo-reset hidden>Reset the demo</button></p>
+</div>
+<header class="toolbar">
+      <div class="swarm-state running" data-swarm-state="running"><span class="pulse"></span><span><span class="long">Swarm </span>running</span></div>
+      <div class="toolbar-actions">
+<form method="post" action="/swarm/cancel-queued" class="inline" data-confirm="Every queued and waiting task will be cancelled, and the agents they belong to will be paused." data-confirm-title="Cancel queued work?" data-confirm-ok="Cancel the work">
+  <button class="btn " type="submit" aria-label="Cancel queued work"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#xcircle"></use></svg><span class="long">Cancel queued work</span><span class="short"></span></button>
+</form>
+<form method="post" action="/swarm/pause" class="inline" data-swarm="yes">
+  <button class="btn " type="submit" aria-label="Pause swarm"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#pause"></use></svg><span class="long">Pause swarm</span><span class="short">Pause</span></button>
+</form>
+<form method="post" action="/swarm/stop" class="inline" data-swarm="yes" data-confirm="No new work will start, and running tasks halt at their next checkpoint. Nothing runs until you resume." data-confirm-title="Stop everything?" data-confirm-ok="Emergency stop" data-confirm-danger="yes">
+  <button class="btn danger solid" type="submit" aria-label="Emergency stop"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#stop"></use></svg><span class="long">Emergency stop</span><span class="short">Stop</span></button>
+</form>
+      </div>
+    </header>
+    <main class="content" id="main">
+<div class="page-head"><div class="page-head-main">
+  <a class="crumb" href="/lirez-genesis/experiments/"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#back"></use></svg>Experiments</a>
+  <h1>Lookout · experiment #4</h1>
+  <div class="title-badges"><span class="badge info" title="">running</span><span class="badge plain mono">exp_415bfbef6b86</span></div>
+  </div></div>
+<div class="card">
+<div class="progress">
+  <ol class="steps" aria-hidden="true">
+    <li class="step done" title="1 · Research"></li><li class="step done" title="2 · Form hypothesis"></li><li class="step done" title="3 · Assess feasibility"></li><li class="step done" title="4 · Design experiment"></li><li class="step done" title="4b · Supervisor review"></li><li class="step done" title="5–6 · Permissions &amp; approval"></li><li class="step done" title="7 · Execute permitted work"></li><li class="step now" title="8 · Record outcomes"></li><li class="step " title="9 · Evaluate"></li><li class="step " title="10 · Learn &amp; evolve"></li><li class="step " title="11 · Next step scheduled"></li>
+  </ol>
+  <p class="steps-caption"><b>8 · Record outcomes</b><span>Stage 8 of 11</span></p>
+  <details class="steps-all"><summary>All stages</summary><div class="details-body"><ol class="step-list">
+    <li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>1 · Research</li><li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>2 · Form hypothesis</li><li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>3 · Assess feasibility</li><li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>4 · Design experiment</li><li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>4b · Supervisor review</li><li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>5–6 · Permissions &amp; approval</li><li class="done"><span class="tick-box"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg></span>7 · Execute permitted work</li><li class="now"><span class="tick-box"></span>8 · Record outcomes</li><li class=""><span class="tick-box"></span>9 · Evaluate</li><li class=""><span class="tick-box"></span>10 · Learn &amp; evolve</li><li class=""><span class="tick-box"></span>11 · Next step scheduled</li>
+  </ol></div></details>
+</div>
+</div>
+<div class="grid g2">
+  <div class="card">
+    <div class="card-head"><h2>Design</h2></div>
+    <dl class="kv">
+      <dt>Hypothesis</dt><dd>Independent online shops in one niche will pay for a concise monthly report of competitors&#39; public prices, promotions and new products, because tracking this manually is tedious and they fear being undercut.</dd>
+      <dt>Target customer</dt><dd>Independent specialty coffee roasters that sell online (one niche to start)</dd>
+      <dt>Proposed offer</dt><dd>A one-page monthly report on 10 named competitors&#39; public prices, promotions and new products, with three suggested actions.</dd>
+      <dt>Why they might pay</dt><dd>Faster, better-informed pricing decisions without hours of manual checking.</dd>
+      <dt>Minimum deliverable</dt><dd>One sample competitor report built from public information.</dd>
+      <dt>Test</dt><dd>Produce one free sample report for an example shop&#39;s competitive set. With your approval, offer it to 5-10 roasters via their published business contact addresses.</dd>
+      <dt>Success metric</dt><dd>At least one paid report (verified revenue at or above the survival threshold) in the window.</dd>
+      <dt>Evidence to collect</dt><dd><ul class="small"><li>Emails sent</li><li>Replies</li><li>Objections about price or usefulness</li><li>Paid reports with a payment reference</li></ul></dd>
+      <dt>Stop conditions</dt><dd><ul class="small"><li>10 offers with no positive reply</li><li>Site terms prohibit the data collection needed</li></ul></dd>
+      <dt>Income scenario</dt><dd>
+<div class="scenario">
+  <div class="scenario-head"><b>What it would take</b> <span class="badge warn">Scenario, not a forecast</span></div>
+    <p class="small">This first test reaches up to 10 contacts at $29 each. 1 sale = $29, 2 sales = $58. Clearing the $10 survival target takes 1 sale. Reaching $500 a month takes 18 sales, which is more than the 10 contacts in this first test. About 2 hours of your time per sale, or about 36 hours for $500 a month. Uses the first price listed: “$29 one-off report; $39/month subscription”.</p>
+    <h3>Prices from Claude's research</h3>
+    <div class="table-wrap"><table>
+      <tr><th>Price point</th><th class="num">1 sale</th><th class="num">2 sales</th><th class="num">Sales for $500/month</th></tr>
+      <tr><td>Low</td><td class="num">$19</td><td class="num">$38</td><td class="num">27</td></tr><tr><td>Mid</td><td class="num">$29</td><td class="num">$58</td><td class="num">18</td></tr><tr><td>High</td><td class="num">$129</td><td class="num">$258</td><td class="num">4</td></tr>
+    </table></div>
+    <p class="small sub">The only public price found is for a much larger tool.</p>
+    <p class="small muted">Found by Claude, so check before relying on it:
+      <a href="https://example.com/pricelantern" rel="noopener noreferrer nofollow" target="_blank">https://example.com/pricelantern</a></p>
+    <p class="small muted">Simple arithmetic from this offer&#39;s test price and time estimate. It does not predict how many people will buy. Before fees, refunds and taxes, and excludes time spent finding customers.</p>
+</div>
+</dd>
+      <dt>Evaluation window</dt><dd>Not started. Begins once the planned actions have been carried out.</dd>
+    </dl>
+  </div>
+  <div class="col">
+    <div class="card">
+      <div class="card-head"><h2>Planned actions and approvals</h2></div>
+      <div class="table-wrap"><table>
+        <tr><th>Action</th><th>Target</th><th>Permission</th></tr>
+        <tr><td class="wrap">Draft the offer description and pricing page text<div class="cell-sub">draft offer</div></td><td class="small wrap">Internal</td>
+          <td><span class="badge good" title="">allowed</span></td></tr>
+        <tr><td class="wrap">Build an internal sample deliverable to show prospects<div class="cell-sub">create sample deliverable</div></td><td class="small wrap">Internal</td>
+          <td><span class="badge good" title="">allowed</span></td></tr>
+        <tr><td class="wrap">You send a short personalised offer with the sample report<div class="cell-sub">send message</div></td><td class="small wrap">5-10 independent roasters via their published business contact addresses</td>
+          <td><span class="badge warn" title="Waiting for you to approve activation.">approval required</span></td></tr>
+      </table></div>
+      <hr><h3>Approval requests</h3>
+        <div class="card-actions"><p class="small"><span class="badge muted" title="">used</span> You send a short personalised offer with the sample report <span class="muted">· 2d ago · “Offer them the quarterly report.”</span></p></div>
+      <hr><h3>Execution</h3>
+        <div class="card-actions"><span class="badge good" title="">completed</span> <span class="small">draft offer</span>
+          </div><div class="card-actions"><span class="badge good" title="">completed</span> <span class="small">create sample deliverable</span>
+          </div><div class="card-actions"><span class="badge warn" title="">handed off</span> <span class="small">send message</span>
+<form method="post" action="/actions/act_2f859114fedd/mark" class="inline">
+  <input type="hidden" name="performed" value="yes">
+  <button class="btn sm good" type="submit"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg><span>I performed it</span></button>
+</form>
+<form method="post" action="/actions/act_2f859114fedd/mark" class="inline" data-confirm="The agent will be paused." data-confirm-title="You did not perform this action?" data-confirm-ok="Record it">
+  <input type="hidden" name="performed" value="no">
+  <button class="btn sm" type="submit"><span>Not performed</span></button>
+</form>
+</div>
+    </div>
+    <div class="card">
+      <div class="card-head"><h2>Outcome</h2></div>
+      <div class="empty"><span class="empty-icon"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#clock"></use></svg></span><b>No outcome yet</b><span>Results appear here when the evaluation window closes.</span></div>
+    </div>
+  </div>
+</div>
+<div class="card">
+  <div class="card-head"><h2>Feasibility</h2><span class="sub">verdict: proceed · evidence medium</span></div>
+  <p class="small sub">2 reliable sources, 0 facts/observations, 0 customer responses. Zero-spend: yes. Scores are only shown when you enter them; nothing is estimated for you. Low evidence means the experiment itself is how evidence gets gathered.</p>
+  <details><summary>Your structured assessment (1 = poor, 5 = strong)</summary><div class="details-body">
+    <form method="post" action="/experiments/exp_415bfbef6b86/scores">
+      <div class="form-grid">
+        <div><label>Evidence of demand</label><select name="score_demand_evidence"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Severity of the customer problem</label><select name="score_problem_severity"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Identifiable target customers</label><select name="score_identifiable_customers"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Feasibility of delivery</label><select name="score_delivery_feasibility"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Time to first possible sale</label><select name="score_time_to_first_sale"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Expected selling price</label><select name="score_price_potential"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Fulfilment cost and complexity (5 = cheap/simple)</label><select name="score_fulfilment_cost"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Competition (5 = little effective competition)</label><select name="score_competition"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Ease of reaching customers</label><select name="score_acquisition_ease"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Repeat-purchase potential</label><select name="score_repeat_potential"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Ability to differentiate</label><select name="score_differentiation"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Legal, privacy and platform constraints (5 = few)</label><select name="score_constraints"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Reliability of the evidence</label><select name="score_evidence_reliability"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+        <div><label>Can be tested without spending money</label><select name="score_zero_cost_testability"><option value="">unscored</option>
+          <option value="1" >1</option><option value="2" >2</option><option value="3" >3</option><option value="4" >4</option><option value="5" >5</option></select></div>
+      </div><button class="btn primary" type="submit"><span>Save assessment</span></button></form>
+  </div></details>
+</div>
+<div class="card">
+  <div class="card-head"><h2>Drafted materials</h2><span class="sub">AI drafts are suggestions for you to review. They are never sent automatically.</span></div>
+    <details open><summary>Drafts <span class="tag">revised by the supervisor (claude-subscription:plan default)</span></summary><div class="details-body">
+      <h3>Offer text</h3><div class="copyable"><pre>One page, once: how your prices compare with ten rivals you choose, what changed this month, and three things worth considering. $29.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Outreach draft</h3><div class="copyable"><pre>Hi [name],
+I compared the public prices of ten independent roasters this month. Your 250 g house blend sits in the middle, but four of the ten now charge for delivery under $40 and you don&#39;t.
+The full one-page report is $29, once. A sample is attached so you can judge it first.
+If you&#39;d rather not hear from me again, reply &#39;no&#39; and that&#39;s the end of it.
+[your name], [your business address]</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Pricing rationale</h3><div class="copyable"><pre>Low enough to decide without a meeting.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Sample deliverable outline</h3><div class="copyable"><pre>Price table for ten shops
+What changed in the last 30 days
+Three suggested actions</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Unresolved questions</h3><ul class="small"><li>Would they prefer it every quarter?</li></ul>
+    </div></details>
+    <details ><summary>Drafts original <span class="tag">ollama:qwen3:4b</span></summary><div class="details-body">
+      <h3>Offer text</h3><div class="copyable"><pre>One page, once: how your prices compare with ten rivals you choose, what changed this month, and three things worth considering. $29.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Outreach draft</h3><div class="copyable"><pre>Hi [name],
+I compared the public prices of ten independent roasters this month. Your 250 g house blend sits in the middle, but four of the ten now charge for delivery under $40 and you don&#39;t.
+The full one-page report is $29, once. A sample is attached so you can judge it first.
+If you&#39;d rather not hear from me again, reply &#39;no&#39; and that&#39;s the end of it.
+[your name], [your business address]</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Pricing rationale</h3><div class="copyable"><pre>Low enough to decide without a meeting.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Sample deliverable outline</h3><div class="copyable"><pre>Price table for ten shops
+What changed in the last 30 days
+Three suggested actions</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Unresolved questions</h3><ul class="small"><li>Would they prefer it every quarter?</li></ul>
+    </div></details>
+    <details ><summary>Hypothesis notes <span class="tag">ollama:qwen3:4b</span></summary><div class="details-body">
+      <h3>Assumptions to test</h3><ul class="small"><li>Price gaps are large enough to surprise them</li><li>One page is enough</li></ul><h3>Cheapest test</h3><div class="copyable"><pre>Ten short emails, each with one real difference taken from the sample.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Disconfirming signals</h3><ul class="small"><li>They read the sample and change nothing</li></ul><h3>Refined hypothesis</h3><div class="copyable"><pre>At least one of ten roasters will pay $29 to see how their prices compare with ten named rivals this month.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div>
+    </div></details>
+    <details ><summary>Research brief <span class="tag">claude-subscription:plan default</span></summary><div class="details-body">
+      <h3>Open questions</h3><ul class="small"><li>Is monthly too often?</li><li>Which three facts would change a decision?</li></ul><h3>Risks</h3><ul class="small"><li>Unsolicited email rules</li><li>Owners may read it once and never need another</li></ul><h3>Summary</h3><div class="copyable"><pre>Independent roasters check rivals&#39; prices irregularly and by hand. Price tracking tools exist but are built for large catalogues. A one-page report at a low one-off price is a cheap way to see if anyone cares.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Verdict</h3><div class="copyable"><pre>uncertain</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Willingness to pay signals</h3><ul class="small"><li>Two shops asked in public how others track competitors</li></ul>
+    </div></details>
+    <details ><summary>Supervisor review <span class="tag">claude-subscription:plan default</span></summary><div class="details-body">
+      <h3>Advice to owner</h3><div class="copyable"><pre>Check the price fact on the day you send it. If it is out of date, the message does more harm than good.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Compliance notes</h3><div class="copyable"><pre>The rewrite adds the sender&#39;s address and a one-word opt-out.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Confidence</h3><div class="copyable"><pre>medium</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Drafts changed</h3><ul class="small"><li>outreach_draft</li></ul><h3>Reasoning</h3><div class="copyable"><pre>The report is good, but the first message read like a sales letter. The rewrite opens with one fact about their own prices, which is the only reason a busy owner would keep reading.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Risks</h3><ul class="small"><li>Cold email needs a real sender name, a postal address and a clear way out</li></ul><h3>Verdict</h3><div class="copyable"><pre>revise</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div>
+    </div></details>
+    <details ><summary>Web research <span class="tag">claude-subscription:plan default</span></summary><div class="details-body">
+      <h3>Competitors</h3><ul class="small"><li>PriceLantern (made up) · Automated price tracking · $129 a month · https://example.com/pricelantern</li></ul><h3>Open questions</h3><ul class="small"><li>Is monthly too often?</li><li>Which three facts would change a decision?</li></ul><h3>Risks</h3><ul class="small"><li>Unsolicited email rules</li><li>Owners may read it once and never need another</li></ul><h3>Sources saved</h3><p class="small">2</p><h3>Summary</h3><div class="copyable"><pre>Independent roasters check rivals&#39; prices irregularly and by hand. Price tracking tools exist but are built for large catalogues. A one-page report at a low one-off price is a cheap way to see if anyone cares.</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Verdict</h3><div class="copyable"><pre>uncertain</pre><button type="button" class="copy-btn" data-copy><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#copy"></use></svg><span>Copy</span></button></div><h3>Willingness to pay signals</h3><ul class="small"><li>Two shops asked in public how others track competitors</li></ul>
+    </div></details>
+</div>
+<div class="grid g2">
+  <div class="card"><div class="card-head"><h2>Evidence collected</h2></div>
+    <div class="empty"><span class="empty-icon"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#search"></use></svg></span><b>No evidence yet</b><span>Add it on the agent page.</span></div></div>
+  <div class="card"><div class="card-head"><h2>Revenue and cost</h2></div>
+    <p class="muted small">No revenue attributed to this experiment.</p>
+    <p class="muted small">No recorded costs.</p></div>
+</div>
+    </main>
+  </div>
+</div>
+<div class="toasts" aria-live="polite">
+</div>
+<dialog class="sheet" id="confirm-sheet" aria-labelledby="sheet-title" aria-describedby="sheet-text">
+  <div class="sheet-icon"><span data-icon="ask"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#info"></use></svg></span><span data-icon="warn" hidden><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#warning"></use></svg></span></div>
+  <h2 id="sheet-title">Are you sure?</h2>
+  <p id="sheet-text"></p>
+  <div class="sheet-actions">
+    <button type="button" class="btn" data-sheet="cancel"><span>Keep as is</span></button>
+    <button type="button" class="btn primary" data-sheet="ok"><span>Continue</span></button>
+  </div>
+</dialog>
+<script src="/lirez-genesis/demo/demo.js?v=cadfd056"></script>
+<div id="page-end"></div>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<div class="page-head"><div class="page-head-main"><h1>Supervisor proposals</h1>
+  <p>Claude reviews results and LIREZ's own code, then suggests code changes, new strategies and policy ideas. <b>Nothing here runs automatically.</b> Accepting a strategy creates an agent; accepted code changes are made later, in a reviewed session with tests.</p></div>
+  <div class="page-head-actions">
+<form method="post" action="/supervisor/review" class="inline" data-confirm="The supervisor reads a copy of the code and the current results. This uses some of your Claude plan allowance." data-confirm-title="Queue a system review?" data-confirm-ok="Queue review">
+  <button class="btn primary" type="submit"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#sparkles"></use></svg><span>Ask for a system review now</span></button>
+</form>
+</div>
+</div>
+<div class="grid g3">
+<div class="tile" data-tile="Supervisor">
+  <div class="k"><span class="k-icon purple"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#sparkles"></use></svg></span><span>Supervisor</span></div>
+  <div class="v">Ready</div>
+  <div class="n">Signed in with a Claude plan.</div>
+</div>
+<div class="tile" data-tile="Open proposals">
+  <div class="k"><span class="k-icon orange"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#tray"></use></svg></span><span>Open proposals</span></div>
+  <div class="v">2</div>
+  <div class="n">waiting for your decision</div>
+</div>
+<div class="tile" data-tile="Last system review">
+  <div class="k"><span class="k-icon "><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#clock"></use></svg></span><span>Last system review</span></div>
+  <div class="v">6h ago</div>
+  <div class="n">automatic every 7 days once results exist</div>
+</div>
+</div>
+<h2 class="section-title">Waiting for you <span class="count" data-count="proposals">2</span></h2>
+<div class="card attention" data-l="props" data-u="prp_3ede79f3cb98">
+  <div class="card-head"><h2>Warn before the same contact is messaged twice</h2><span class="sub"><span class="tag">code</span> · supervisor:system review · 6h ago</span></div>
+    <dl class="kv">
+      <dt>Problem</dt><dd class="wrap">Lookout&#39;s second round reached two shops that had already received the sample.</dd>
+      <dt>Proposed change</dt><dd class="wrap">Compare hashed contact references across a strategy&#39;s experiments and warn on a match.</dd>
+      <dt>Expected benefit</dt><dd class="wrap">No repeated messages, and cleaner results.</dd>
+      <dt>Risk</dt><dd class="wrap">Only works if contacts are recorded each time.</dd>
+      <dt>Test plan</dt><dd class="wrap">Record the same reference in two experiments and check that the warning appears.</dd>
+    </dl>
+  <form method="post" action="/proposals/prp_3ede79f3cb98/decide" class="decision">
+    <input type="text" name="note" placeholder="Optional note" aria-label="Optional note">
+    <button class="btn lg primary" type="submit" name="decision" value="accept"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg><span>Accept</span></button>
+    <button class="btn lg" type="submit" name="decision" value="reject"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#x"></use></svg><span>Reject</span></button>
+  </form>
+</div>
+<div class="card attention" data-l="props" data-u="prp_42031a27164e">
+  <div class="card-head"><h2>Record who can say yes before a test starts</h2><span class="sub"><span class="tag">code</span> · supervisor:diagnosis · 5d ago · <a href="/lirez-genesis/agents/agt_bdebaad4fa4b/">Prospector</a></span></div>
+    <dl class="kv">
+      <dt>Problem</dt><dd class="wrap">Prospector lost a full window waiting for a board vote nobody had planned for.</dd>
+      <dt>Proposed change</dt><dd class="wrap">Add one question to the assessment form: who approves this price, and how often do they meet?</dd>
+      <dt>Expected benefit</dt><dd class="wrap">Windows start when a decision is actually possible.</dd>
+      <dt>Risk</dt><dd class="wrap">One more field to fill in.</dd>
+    </dl>
+  <form method="post" action="/proposals/prp_42031a27164e/decide" class="decision">
+    <input type="text" name="note" placeholder="Optional note" aria-label="Optional note">
+    <button class="btn lg primary" type="submit" name="decision" value="accept"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#check"></use></svg><span>Accept</span></button>
+    <button class="btn lg" type="submit" name="decision" value="reject"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#x"></use></svg><span>Reject</span></button>
+  </form>
+</div>
+<div class="card" data-empty="props" hidden><div class="empty"><span class="empty-icon"><svg class="i " aria-hidden="true"><use href="/lirez-genesis/static/icons.svg?v=1793534226#sparkles"></use></svg></span><b>No open proposals</b><span>After experiments are evaluated, the supervisor diagnoses failures and reviews the system, then posts ideas here.</span></div></div>
+<div class="grid g2">
+  <div class="card">
+    <div class="card-head"><h2>Decided</h2></div>
+    <div class="table-wrap"><table><tr><th>Proposal</th><th>Status</th><th>Note</th><th></th></tr>
+      <tr data-l="decided" data-u="prp_5c58abd901e1"><td class="small wrap">New strategy: Small Café Menu Refresh<div class="cell-sub">strategy · 2026-12-27 14:20 UTC</div></td>
+        <td><span class="badge good" title="">implemented</span></td>
+        <td class="small wrap">Agent agt_8348ff885146 created from this strategy.</td>
+        <td></td></tr><tr data-l="decided" data-u="prp_32d18d9b47df"><td class="small wrap">Ask every customer one question after delivery<div class="cell-sub">operations · 2026-12-13 16:00 UTC</div></td>
+        <td><span class="badge good" title="">accepted</span></td>
+        <td class="small wrap">Good idea. Accepted. Code and policy proposals are never applied automatically — implement them in a reviewed development session (with tests) and mark them implemented.</td>
+        <td>
+<form method="post" action="/proposals/prp_32d18d9b47df/decide" class="inline">
+  <input type="hidden" name="decision" value="implemented">
+  <button class="btn sm" type="submit"><span>Mark implemented</span></button>
+</form>
+</td></tr><tr data-l="decided" data-u="prp_18cbbe8ca1ae"><td class="small wrap">Lower the survival threshold to $5<div class="cell-sub">policy · 2026-11-29 16:00 UTC</div></td>
+        <td><span class="badge critical" title="">rejected</span></td>
+        <td class="small wrap">No. The threshold is what keeps this honest.</td>
+        <td></td></tr><tr data-l="decided" data-u="prp_0df64b5ef5ff"><td class="small wrap">Show how long an approved action has been waiting for you<div class="cell-sub">code · 2026-11-22 16:00 UTC</div></td>
+        <td><span class="badge good" title="">implemented</span></td>
+        <td class="small wrap">Yes, I keep missing these. Accepted. Code and policy proposals are never applied automatically — implement them in a reviewed development session (with tests) and mark them implemented. Implemented: Built and tested.</td>
+        <td></td></tr>
+    </table></div>
+  </div>
+  <div class="card">
+    <div class="card-head"><h2>Recent supervisor work</h2><a href="/lirez-genesis/tasks/">Task queue</a></div>
+    <div class="table-wrap"><table><tr><td class="nowrap">system review</td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">system review: 1 proposal(s), 1 strategy idea(s)</td><td class="small nowrap">6h ago</td></tr><tr><td class="nowrap">failure diagnosis</td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">supervisor diagnosis recorded</td><td class="small nowrap">5d ago</td></tr><tr><td class="nowrap">system review</td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">system review: 0 proposal(s), 0 strategy idea(s)</td><td class="small nowrap">7d ago</td></tr><tr><td class="nowrap">system review</td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">system review: 1 proposal(s), 0 strategy idea(s)</td><td class="small nowrap">14d ago</td></tr><tr><td class="nowrap">failure diagnosis</td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">supervisor diagnosis recorded</td><td class="small nowrap">19d ago</td></tr><tr><td class="nowrap">system review</td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">system review: 0 proposal(s), 0 strategy idea(s)</td><td class="small nowrap">22d ago</td></tr><tr><td class="nowrap">failure diagnosis</td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">supervisor diagnosis recorded</td><td class="small nowrap">23d ago</td></tr><tr><td class="nowrap">failure diagnosis</td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">supervisor diagnosis recorded</td><td class="small nowrap">26d ago</td></tr><tr><td class="nowrap">failure diagnosis</td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">supervisor diagnosis recorded</td><td class="small nowrap">28d ago</td></tr><tr><td class="nowrap">system review</td><td><span class="badge good" title="">completed</span></td>
+      <td class="small wrap">system review: 1 proposal(s), 0 strategy idea(s)</td><td class="small nowrap">29d ago</td></tr></table></div>
+  </div>
+</div>
